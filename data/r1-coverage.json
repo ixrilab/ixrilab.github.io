@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:19:29.980Z",
+  "generatedAt": "2026-12-01T10:42:59.720Z",
   "timezone": "Australia/Sydney",
   "source": {
     "name": "2025 Carnegie Research Activity Designations",
@@ -7,7 +7,7 @@
     "expectedR1Count": 187,
     "status": "Verified",
     "detail": "All eight official result pages matched the expected R1 count.",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-01"
   },
   "summary": {
     "registered": 187,
@@ -1662,8 +1662,8 @@
       "adapterType": "algolia-angular",
       "portalUrl": "https://faculty.utexas.edu/career",
       "sourceId": "ut-austin-faculty-careers",
-      "lastChecked": "2026-11-30",
-      "postingsInspected": 170,
+      "lastChecked": "2026-12-01",
+      "postingsInspected": 167,
       "candidatesFound": 2,
       "trackedJobs": [
         {
@@ -1922,8 +1922,8 @@
       "adapterType": "uc-recruit-html",
       "portalUrl": "https://aprecruit.berkeley.edu/apply",
       "sourceId": "uc-berkeley-ap-recruit",
-      "lastChecked": "2026-11-30",
-      "postingsInspected": 162,
+      "lastChecked": "2026-12-01",
+      "postingsInspected": 155,
       "candidatesFound": 0,
       "trackedJobs": [
         {
@@ -1965,8 +1965,8 @@
       "adapterType": "uc-recruit-html",
       "portalUrl": "https://recruit.ap.uci.edu/apply",
       "sourceId": "uc-irvine-ap-recruit",
-      "lastChecked": "2026-11-30",
-      "postingsInspected": 330,
+      "lastChecked": "2026-12-01",
+      "postingsInspected": 324,
       "candidatesFound": 1,
       "trackedJobs": [
         {
