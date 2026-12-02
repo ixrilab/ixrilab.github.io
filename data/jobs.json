@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:42:59.720Z",
+  "generatedAt": "2026-12-02T17:22:20.670Z",
   "timezone": "Australia/Sydney",
   "policyVersion": "2026-09-21",
   "profileBasis": "Dooyoung Kim's published research in space-adaptive XR, XRMemory, immersive human factors, interactive 3D intelligence, and spatially grounded human-AI systems.",
@@ -84,7 +84,7 @@
       ],
       "priorityScore": 91,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -139,7 +139,7 @@
       ],
       "priorityScore": 90,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -198,7 +198,7 @@
       ],
       "priorityScore": 82,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -258,53 +258,7 @@
       ],
       "priorityScore": 82,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
-      "verificationNote": "HTTP 200",
-      "changeType": "Unchanged",
-      "changeLog": [
-        {
-          "date": "2026-09-21",
-          "type": "Newly Posted",
-          "detail": "Added after official-source verification."
-        }
-      ]
-    },
-    {
-      "id": "ttu-honors-design-hci-46159",
-      "country": "United States",
-      "university": "Texas Tech University",
-      "department": "Honors College",
-      "title": "Assistant Professor in Design-Focused Human-Computer Interaction",
-      "rankTrack": "Assistant Professor",
-      "rankTrackDetail": "Assistant Professor, nine-month tenure-track",
-      "researchArea": "Design-focused HCI and interdisciplinary interactive systems",
-      "priorityDate": null,
-      "finalDeadline": "2026-12-01",
-      "deadlineNote": "Applications close 1 December 2026",
-      "postedDate": null,
-      "postingAgeStatus": "Date unavailable",
-      "status": "Open",
-      "officialUrl": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?ad_id=189DB900-BD1A-41FF-BA94-405EF69003B9&partnerid=25898&siteid=5637&PageType=JobDetails&jobid=923624",
-      "fitLevel": "Direct",
-      "fitNote": "The exact title is design-focused HCI and the interdisciplinary framing supports XR interface work. The collaboration case relies on cross-unit visualisation/XR rather than a dense same-college XR cluster.",
-      "institutionStrength": "Strong",
-      "institutionScore": 3,
-      "institutionEvidence": "Carnegie R1 eligibility is verified; no additional prestige premium is applied.",
-      "institutionEvidenceUrl": "https://www.ttu.edu/research/",
-      "r1Verified": true,
-      "collaborationEvidenceScore": 60,
-      "collaborationFaculty": [
-        {
-          "name": "Tommy Dang",
-          "unitRelationship": "Cross-unit Computer Science",
-          "areas": "Interactive data visualisation, visual analytics, VR, and AR",
-          "profileUrl": "https://www.myweb.ttu.edu/tnhondan/",
-          "venueEvidence": "Official page lists IEEE TVCG papers and IEEE VR activity."
-        }
-      ],
-      "priorityScore": 79,
-      "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -350,7 +304,7 @@
       ],
       "priorityScore": 79,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -449,7 +403,7 @@
       ],
       "priorityScore": 76,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -515,7 +469,7 @@
         }
       ],
       "priorityScore": 63,
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "firstSeen": "2026-09-21",
       "changeType": "Unchanged",
@@ -583,7 +537,7 @@
       ],
       "priorityScore": 59,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -644,7 +598,7 @@
       ],
       "priorityScore": 59,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -704,7 +658,7 @@
       ],
       "priorityScore": 54,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -748,9 +702,9 @@
           "venueEvidence": "CHI/UIST/SIGGRAPH evidence; no ISMAR/IEEE VR/TVCG item verified."
         }
       ],
-      "priorityScore": 52,
+      "priorityScore": 50,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -803,7 +757,7 @@
       ],
       "priorityScore": 49,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -849,7 +803,7 @@
       ],
       "priorityScore": 49,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -895,7 +849,7 @@
       ],
       "priorityScore": 47,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -941,60 +895,7 @@
       ],
       "priorityScore": 46,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
-      "verificationNote": "HTTP 200",
-      "changeType": "Unchanged",
-      "changeLog": [
-        {
-          "date": "2026-09-21",
-          "type": "Newly Posted",
-          "detail": "Added after official-source verification."
-        }
-      ]
-    },
-    {
-      "id": "stanford-bmds-open-rank-2026",
-      "country": "United States",
-      "university": "Stanford University",
-      "department": "Department of Biomedical Data Science, School of Medicine",
-      "title": "Assistant, Associate, or Full Professor of Biomedical Data Science",
-      "rankTrack": "Open Rank (Assistant accepted)",
-      "rankTrackDetail": "Open rank, University Tenure Line; Assistant Professor applicants accepted",
-      "researchArea": "Biomedical AI, human-AI interaction and teamwork, explainable and trustworthy AI, simulations, biosensors, and digital twins",
-      "priorityDate": "2026-11-01",
-      "finalDeadline": null,
-      "deadlineNote": "Review begins 1 November 2026; open until filled",
-      "postedDate": null,
-      "postingAgeStatus": "Date unavailable",
-      "status": "Open",
-      "officialUrl": "https://facultypositions.stanford.edu/jobs/assistant-associate-or-full-professor-of-biomedical-data-science-stanford-university-california-united-states",
-      "fitLevel": "Broad",
-      "fitNote": "Stanford is an exceptional environment and the ad names human-AI interaction, but this is fundamentally a biomedical data-science search. Treat it as a selective option only if the proposed agenda is genuinely health-centred; do not let prestige inflate the fit.",
-      "institutionStrength": "Exceptional",
-      "institutionScore": 8,
-      "institutionEvidence": "Carnegie R1 and AAU member with strong HAI and spatial-imaging infrastructure.",
-      "institutionEvidenceUrl": "https://hai.stanford.edu/",
-      "r1Verified": true,
-      "collaborationEvidenceScore": 80,
-      "collaborationFaculty": [
-        {
-          "name": "Roxana Daneshjou",
-          "unitRelationship": "Same department",
-          "areas": "Human-AI interaction, clinical-AI evaluation, and responsible biomedical AI",
-          "profileUrl": "https://dbds.stanford.edu/people/roxana-daneshjou/",
-          "venueEvidence": "No ISMAR/IEEE VR/TVCG item verified."
-        },
-        {
-          "name": "Gordon Wetzstein",
-          "unitRelationship": "Cross-unit Electrical Engineering and Computer Science",
-          "areas": "VR, wearable computing, computational imaging, and spatial intelligence",
-          "profileUrl": "https://profiles.stanford.edu/gordon-wetzstein",
-          "venueEvidence": "Official materials list IEEE VR Best Journal Paper and many TVCG/IEEE VR/ISMAR papers."
-        }
-      ],
-      "priorityScore": 26,
-      "firstSeen": "2026-09-21",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-03",
       "verificationNote": "HTTP 200",
       "changeType": "Unchanged",
       "changeLog": [
@@ -1067,6 +968,58 @@
       "closedAt": "2026-11-04"
     },
     {
+      "id": "ttu-honors-design-hci-46159",
+      "country": "United States",
+      "university": "Texas Tech University",
+      "department": "Honors College",
+      "title": "Assistant Professor in Design-Focused Human-Computer Interaction",
+      "rankTrack": "Assistant Professor",
+      "rankTrackDetail": "Assistant Professor, nine-month tenure-track",
+      "researchArea": "Design-focused HCI and interdisciplinary interactive systems",
+      "priorityDate": null,
+      "finalDeadline": "2026-12-01",
+      "deadlineNote": "Applications close 1 December 2026",
+      "postedDate": null,
+      "postingAgeStatus": "Date unavailable",
+      "status": "Closed",
+      "officialUrl": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?ad_id=189DB900-BD1A-41FF-BA94-405EF69003B9&partnerid=25898&siteid=5637&PageType=JobDetails&jobid=923624",
+      "fitLevel": "Direct",
+      "fitNote": "The exact title is design-focused HCI and the interdisciplinary framing supports XR interface work. The collaboration case relies on cross-unit visualisation/XR rather than a dense same-college XR cluster.",
+      "institutionStrength": "Strong",
+      "institutionScore": 3,
+      "institutionEvidence": "Carnegie R1 eligibility is verified; no additional prestige premium is applied.",
+      "institutionEvidenceUrl": "https://www.ttu.edu/research/",
+      "r1Verified": true,
+      "collaborationEvidenceScore": 60,
+      "collaborationFaculty": [
+        {
+          "name": "Tommy Dang",
+          "unitRelationship": "Cross-unit Computer Science",
+          "areas": "Interactive data visualisation, visual analytics, VR, and AR",
+          "profileUrl": "https://www.myweb.ttu.edu/tnhondan/",
+          "venueEvidence": "Official page lists IEEE TVCG papers and IEEE VR activity."
+        }
+      ],
+      "priorityScore": 77,
+      "firstSeen": "2026-09-21",
+      "lastVerified": "2026-12-03",
+      "verificationNote": "Final deadline passed on 2026-12-01",
+      "changeType": "Closed",
+      "changeLog": [
+        {
+          "date": "2026-09-21",
+          "type": "Newly Posted",
+          "detail": "Added after official-source verification."
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Closed",
+          "detail": "Final deadline passed on 2026-12-01"
+        }
+      ],
+      "closedAt": "2026-12-03"
+    },
+    {
       "id": "cornell-wcm-ai-implementation-2026",
       "country": "United States",
       "university": "Cornell University (Weill Cornell Medicine)",
@@ -1120,7 +1073,7 @@
           "venueEvidence": "Strong digital-health collaboration evidence; no target XR venue credit used."
         }
       ],
-      "priorityScore": 58,
+      "priorityScore": 56,
       "lastVerified": "2026-11-04",
       "verificationNote": "HTTP 404",
       "firstSeen": "2026-09-21",
@@ -1193,7 +1146,7 @@
           "venueEvidence": "Direct health-AI and intelligent-systems alignment; no target XR venue credit used."
         }
       ],
-      "priorityScore": 58,
+      "priorityScore": 56,
       "lastVerified": "2026-11-04",
       "verificationNote": "HTTP 404",
       "firstSeen": "2026-09-21",
@@ -1329,6 +1282,65 @@
         }
       ],
       "closedAt": "2026-10-16"
+    },
+    {
+      "id": "stanford-bmds-open-rank-2026",
+      "country": "United States",
+      "university": "Stanford University",
+      "department": "Department of Biomedical Data Science, School of Medicine",
+      "title": "Assistant, Associate, or Full Professor of Biomedical Data Science",
+      "rankTrack": "Open Rank (Assistant accepted)",
+      "rankTrackDetail": "Open rank, University Tenure Line; Assistant Professor applicants accepted",
+      "researchArea": "Biomedical AI, human-AI interaction and teamwork, explainable and trustworthy AI, simulations, biosensors, and digital twins",
+      "priorityDate": "2026-11-01",
+      "finalDeadline": null,
+      "deadlineNote": "Review begins 1 November 2026; open until filled",
+      "postedDate": null,
+      "postingAgeStatus": "Date unavailable",
+      "status": "Closed",
+      "officialUrl": "https://facultypositions.stanford.edu/jobs/assistant-associate-or-full-professor-of-biomedical-data-science-stanford-university-california-united-states",
+      "fitLevel": "Broad",
+      "fitNote": "Stanford is an exceptional environment and the ad names human-AI interaction, but this is fundamentally a biomedical data-science search. Treat it as a selective option only if the proposed agenda is genuinely health-centred; do not let prestige inflate the fit.",
+      "institutionStrength": "Exceptional",
+      "institutionScore": 8,
+      "institutionEvidence": "Carnegie R1 and AAU member with strong HAI and spatial-imaging infrastructure.",
+      "institutionEvidenceUrl": "https://hai.stanford.edu/",
+      "r1Verified": true,
+      "collaborationEvidenceScore": 80,
+      "collaborationFaculty": [
+        {
+          "name": "Roxana Daneshjou",
+          "unitRelationship": "Same department",
+          "areas": "Human-AI interaction, clinical-AI evaluation, and responsible biomedical AI",
+          "profileUrl": "https://dbds.stanford.edu/people/roxana-daneshjou/",
+          "venueEvidence": "No ISMAR/IEEE VR/TVCG item verified."
+        },
+        {
+          "name": "Gordon Wetzstein",
+          "unitRelationship": "Cross-unit Electrical Engineering and Computer Science",
+          "areas": "VR, wearable computing, computational imaging, and spatial intelligence",
+          "profileUrl": "https://profiles.stanford.edu/gordon-wetzstein",
+          "venueEvidence": "Official materials list IEEE VR Best Journal Paper and many TVCG/IEEE VR/ISMAR papers."
+        }
+      ],
+      "priorityScore": 26,
+      "firstSeen": "2026-09-21",
+      "lastVerified": "2026-12-03",
+      "verificationNote": "HTTP 404",
+      "changeType": "Closed",
+      "changeLog": [
+        {
+          "date": "2026-09-21",
+          "type": "Newly Posted",
+          "detail": "Added after official-source verification."
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Closed",
+          "detail": "HTTP 404"
+        }
+      ],
+      "closedAt": "2026-12-03"
     }
   ]
 }

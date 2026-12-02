@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:42:59.720Z",
+  "generatedAt": "2026-12-02T17:22:20.670Z",
   "timezone": "Australia/Sydney",
   "source": {
     "name": "2025 Carnegie Research Activity Designations",
@@ -7,7 +7,7 @@
     "expectedR1Count": 187,
     "status": "Verified",
     "detail": "All eight official result pages matched the expected R1 count.",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-03"
   },
   "summary": {
     "registered": 187,
@@ -1413,7 +1413,7 @@
           "id": "stanford-bmds-open-rank-2026",
           "title": "Assistant, Associate, or Full Professor of Biomedical Data Science",
           "officialUrl": "https://facultypositions.stanford.edu/jobs/assistant-associate-or-full-professor-of-biomedical-data-science-stanford-university-california-united-states",
-          "status": "Open"
+          "status": "Closed"
         }
       ]
     },
@@ -1517,7 +1517,7 @@
           "id": "ttu-honors-design-hci-46159",
           "title": "Assistant Professor in Design-Focused Human-Computer Interaction",
           "officialUrl": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?ad_id=189DB900-BD1A-41FF-BA94-405EF69003B9&partnerid=25898&siteid=5637&PageType=JobDetails&jobid=923624",
-          "status": "Open"
+          "status": "Closed"
         },
         {
           "id": "ttu-psych-human-factors-45900",
@@ -1662,8 +1662,8 @@
       "adapterType": "algolia-angular",
       "portalUrl": "https://faculty.utexas.edu/career",
       "sourceId": "ut-austin-faculty-careers",
-      "lastChecked": "2026-12-01",
-      "postingsInspected": 167,
+      "lastChecked": "2026-12-03",
+      "postingsInspected": 166,
       "candidatesFound": 2,
       "trackedJobs": [
         {
@@ -1922,8 +1922,8 @@
       "adapterType": "uc-recruit-html",
       "portalUrl": "https://aprecruit.berkeley.edu/apply",
       "sourceId": "uc-berkeley-ap-recruit",
-      "lastChecked": "2026-12-01",
-      "postingsInspected": 155,
+      "lastChecked": "2026-12-03",
+      "postingsInspected": 152,
       "candidatesFound": 0,
       "trackedJobs": [
         {
@@ -1965,7 +1965,7 @@
       "adapterType": "uc-recruit-html",
       "portalUrl": "https://recruit.ap.uci.edu/apply",
       "sourceId": "uc-irvine-ap-recruit",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "postingsInspected": 324,
       "candidatesFound": 1,
       "trackedJobs": [
