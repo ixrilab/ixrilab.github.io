@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-02T17:22:20.670Z",
+  "generatedAt": "2026-12-03T21:27:48.713Z",
   "timezone": "Australia/Sydney",
   "sourcesChecked": [
     {
       "id": "ut-austin-faculty-careers",
       "institution": "The University of Texas at Austin",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "status": "Verified",
-      "postingsInspected": 166,
+      "postingsInspected": 163,
       "candidatesFound": 2
     },
     {
       "id": "uc-berkeley-ap-recruit",
       "institution": "University of California, Berkeley",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "status": "Verified",
-      "postingsInspected": 152,
+      "postingsInspected": 149,
       "candidatesFound": 0
     },
     {
       "id": "uc-irvine-ap-recruit",
       "institution": "University of California, Irvine",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "status": "Verified",
-      "postingsInspected": 324,
+      "postingsInspected": 325,
       "candidatesFound": 1
     }
   ],
