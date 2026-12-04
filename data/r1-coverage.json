@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:27:48.713Z",
+  "generatedAt": "2026-12-04T10:59:30.552Z",
   "timezone": "Australia/Sydney",
   "source": {
     "name": "2025 Carnegie Research Activity Designations",
@@ -1923,7 +1923,7 @@
       "portalUrl": "https://aprecruit.berkeley.edu/apply",
       "sourceId": "uc-berkeley-ap-recruit",
       "lastChecked": "2026-12-04",
-      "postingsInspected": 149,
+      "postingsInspected": 151,
       "candidatesFound": 0,
       "trackedJobs": [
         {
@@ -1966,7 +1966,7 @@
       "portalUrl": "https://recruit.ap.uci.edu/apply",
       "sourceId": "uc-irvine-ap-recruit",
       "lastChecked": "2026-12-04",
-      "postingsInspected": 325,
+      "postingsInspected": 326,
       "candidatesFound": 1,
       "trackedJobs": [
         {

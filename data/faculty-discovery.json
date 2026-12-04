@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:27:48.713Z",
+  "generatedAt": "2026-12-04T10:59:30.552Z",
   "timezone": "Australia/Sydney",
   "sourcesChecked": [
     {
@@ -15,7 +15,7 @@
       "institution": "University of California, Berkeley",
       "checkedAt": "2026-12-04",
       "status": "Verified",
-      "postingsInspected": 149,
+      "postingsInspected": 151,
       "candidatesFound": 0
     },
     {
@@ -23,7 +23,7 @@
       "institution": "University of California, Irvine",
       "checkedAt": "2026-12-04",
       "status": "Verified",
-      "postingsInspected": 325,
+      "postingsInspected": 326,
       "candidatesFound": 1
     }
   ],
