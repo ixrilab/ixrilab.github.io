@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:59:30.552Z",
+  "generatedAt": "2026-12-05T03:33:20.400Z",
   "timezone": "Australia/Sydney",
   "status": "partial",
   "stages": {
@@ -10,12 +10,12 @@
       "failedSources": []
     },
     "faculty": {
-      "status": "ok",
+      "status": "partial",
       "retained": 23,
-      "verified": 16,
+      "verified": 15,
       "expired": 0,
       "closed": 0,
-      "unverified": 0,
+      "unverified": 1,
       "active": 16,
       "closedTotal": 7
     },
