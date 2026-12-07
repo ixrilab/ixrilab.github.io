@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T03:09:15.691Z",
+  "generatedAt": "2026-12-07T03:18:57.574Z",
   "timezone": "Australia/Sydney",
   "sourcesChecked": [
     {
       "id": "ut-austin-faculty-careers",
       "institution": "The University of Texas at Austin",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "status": "Verified",
       "postingsInspected": 161,
       "candidatesFound": 2
@@ -13,7 +13,7 @@
     {
       "id": "uc-berkeley-ap-recruit",
       "institution": "University of California, Berkeley",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "status": "Verified",
       "postingsInspected": 151,
       "candidatesFound": 0
@@ -21,7 +21,7 @@
     {
       "id": "uc-irvine-ap-recruit",
       "institution": "University of California, Irvine",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "status": "Verified",
       "postingsInspected": 327,
       "candidatesFound": 1
@@ -68,7 +68,7 @@
       "title": "Open Rank Faculty Position for Department of Informatics in Human-Computer Interaction",
       "unit": "Donald Bren School of Information and Computer Sciences / Informatics",
       "officialUrl": "https://recruit.ap.uci.edu/JPF10388",
-      "deadlineLabel": "Apply by Dec 5, 2026 for full consideration Open Sep 2, 2026 Apr 1, 2027",
+      "deadlineLabel": "Most recent review date was Dec 5, 2026 Applications accepted until Apr 1, 2027 Open Sep 2, 2026 Apr 1, 2027",
       "postedDate": "2026-09-02",
       "matchedSignals": [
         "HCI"
