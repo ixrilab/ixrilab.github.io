@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+:root{--ink:#071924;--mint:#73eed2;scroll-padding-top:80px}
+body{margin:0;background:#f7f9f8;color:var(--ink);font:17px/1.6 "Helvetica Neue",Arial,sans-serif}
+.wrap,nav{width:min(86%,1250px);margin:auto}
+header,.hero,footer{background:var(--ink);color:white}
+header{position:sticky;top:0;z-index:2;border-bottom:1px solid #ffffff26}
+nav,.brand,.links,.button,.label{display:flex;align-items:center}
+nav{height:80px;gap:3vw;font-size:15px;font-weight:500}
+a{text-decoration:none;color:inherit}
+.brand{margin-right:auto;font-weight:700;font-size:26px;letter-spacing:-1px;gap:10px}
+svg,em,nav a:hover,footer a{color:var(--mint);font-style:normal}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 64%,#103b4b,transparent 49%),var(--ink)}
+canvas{position:absolute;width:100%;height:100%}
+.hero .wrap{position:relative;padding:clamp(72px,7vw,116px) 0}
+.label,small{font: bold 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.45px;margin:0;gap:12px}
+i{width:8px;height:8px;border-radius:50%;background:var(--mint)}
+h1,h2,h3{letter-spacing:-.055em;line-height:1.02;margin:0}
+h1{font-size:clamp(58px,6.55vw,106px);margin:30px 0 24px}
+.intro{max-width:min(42%,510px);color:#d1dfe5;font-size:clamp(17px,1.37vw,21px)}
+.button{margin-top:34px;background:var(--mint);padding:13px 23px;border-radius:6px;width:max-content;gap:26px;font-size:16px;font-weight:600;color:var(--ink)}
+.button:hover{background:white}
+span{font-size:21px;line-height:1}
+#research,footer .wrap{padding:72px 0}
+h2{font-size:clamp(44px,5vw,72px);margin-bottom:36px}
+article{display:grid;grid-template-columns:39% 1fr;gap:6%;border-top:1px solid #bccccc;padding:46px 0;align-items:center}
+img{width:100%;height:auto;border-radius:8px}
+small,article a:not(h3 a){color:#006758}
+h3{font-size:clamp(30px,3vw,48px);margin-top:12px}
+article p{color:#41515c}
+article a,footer a{font-weight:600}
+article a:hover,footer a:hover{text-decoration:underline}
+.links{flex-wrap:wrap;gap:10px 28px}
+@media(max-width:760px){
+nav{flex-wrap:wrap;height:96px;justify-content:space-between;gap:0;font-size:14px;padding:7px 0}
+.brand{width:100%;font-size:22px}svg{width:30px}
+:root{scroll-padding-top:96px}
+.wrap,nav{width:89%}
+.hero .wrap{padding:50px 0 185px}
+h1{font-size:11.7vw;margin:20px 0}
+.intro{max-width:480px}
+.label,small{font-size:10px}
+article{grid-template-columns:1fr;gap:22px;padding:32px 0}
+#research,footer .wrap{padding:45px 0}
+body{font-size:16px}
+canvas{bottom:0;height:250px}
+}
