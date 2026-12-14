@@ -7,3 +7,14 @@
 .review:hover {text-decoration:underline}
 .footer a {color:inherit}
 .editorial-site .nav-wordmark {display:inline}
+.leader img {display:block;object-fit:cover;border-radius:6px;margin-top:18px}
+.leader .people-content {align-self:center;max-width:700px;line-height:1.65}
+.editorial-site .leader h2 {margin-bottom:8px}
+.leader .people-role {margin-bottom:18px;color:var(--editorial-muted)}
+.leader-links {display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:18px;font-size:15px}
+.leader-links a {color:var(--editorial-blue);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+.leader img {width:115px;height:136px;margin:12px 0 16px}
+.editorial-site .people-page .section-block {padding-top:32px}
+}
+.section-block:has(.project-showcase) {scroll-margin-top:0}

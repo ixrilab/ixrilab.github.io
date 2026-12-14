@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 600">
+    <defs>
+    <linearGradient id="brand-grad" gradientUnits="userSpaceOnUse" x1="356" y1="0" x2="929" y2="0">
+      <stop offset="0%" stop-color="#050E3C" />
+      <stop offset="25%" stop-color="#002455" />
+      <stop offset="50%" stop-color="#4A1942" />
+      <stop offset="75%" stop-color="#FF3838" />
+      <stop offset="100%" stop-color="#DC0000" />
+    </linearGradient>
+  </defs>
+    <g transform="translate(-352 -1182)">
+      <path d="M356 1232C572.132 1232 712.869 1734 929 1734" stroke="url(#brand-grad)" stroke-width="73" stroke-linecap="butt" fill="none" />
+      <path d="M356 1734C572.132 1734 712.869 1232 929 1232" stroke="url(#brand-grad)" stroke-width="73" stroke-linecap="butt" fill="none" />
+      <rect x="356" y="1220" width="70" height="522" fill="url(#brand-grad)" />
+      <rect x="859" y="1220" width="70" height="522" fill="url(#brand-grad)" />
+    </g>
+  </svg>
