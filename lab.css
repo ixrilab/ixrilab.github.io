@@ -74,7 +74,7 @@ footer .row small{color:#c4cede}
 dialog{margin:auto;width:min(94%,1000px);border:0;background:#0a1121;color:white;border-radius:12px}
 dialog::backdrop{background:#02081cd9}
 dialog .row{padding:8px 20px}
-dialog button{font-size:28px;width:42px}
+dialog button{display:grid;place-items:center;font-size:24px;width:42px;height:42px}
 video{display:block;width:100%;max-height:72svh;background:black}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:900px){
@@ -167,3 +167,8 @@ section>.row{margin-bottom:30px}
 #filters input[type=search]{flex-basis:100%}
 }
 @media(max-width:390px){.heading h1{font-size:9vw}#filters select{flex-basis:100%}}
+
+.ui-icon{display:inline-block;flex:none;vertical-align:-.14em;pointer-events:none}
+.tail span,.join span{display:inline-flex;align-items:center}
+.play small,.paper>small,.record b,#count,.update small,.label,.folio{font-variant-numeric:tabular-nums lining-nums}
+.icon-tail{white-space:nowrap}
