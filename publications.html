@@ -3,251 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Publications | IXRI Lab</title>
-<meta name="description" content="Publications related to the research of IXRI Lab, including work by the group leader before the lab was established.">
-<link rel="icon" href="assets/ixri.svg">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/editorial.css">
-<link rel="stylesheet" href="lab.css?v=3">
+<link rel="icon" href="media/ixri-micro.svg">
+<meta name="description" content="Publications · Interactive XR Intelligence Lab at La Trobe University, Melbourne.">
+<title>Publications · IXRI Lab — Interactive XR Intelligence Lab</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="lab.js"></script>
 </head>
-<body class="editorial-site">
-<nav class="nav">
-  <div class="container-wide nav-inner">
-    <a href="/" class="nav-logo" aria-label="IXRI Lab home">
-      <img src="assets/ixri.svg" width="20" height="21" alt="">
-      <span class="nav-wordmark">IXRI Lab</span>
-    </a>
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/#research">Research</a>
-      <a href="/publications.html" class="active">Publications</a>
-      <a href="/people.html">People</a>
-      <a href="/#contact">Contact</a>
-    </div>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<section class="page-header">
-  <div class="container">
-    <h1 class="fade-in">Publications</h1><p>Research by our group leader and collaborators, including work published before IXRI Lab was established.</p>
-  </div>
-</section>
-
-<!-- Filter toolbar (sticky below nav) -->
-<div class="pub-toolbar" data-pubs-toolbar>
-  <div class="container pub-toolbar-inner">
-    <label class="pub-search">
-      <svg class="pub-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
-      <input type="search" placeholder="Search title, author, venue..." autocomplete="off" spellcheck="false" aria-label="Search publications">
-      <button type="button" class="pub-clear" data-pubs-clear hidden aria-label="Clear filters">Clear</button>
-    </label>
-    <div class="pub-years" data-pubs-years role="tablist" aria-label="Filter by year"></div>
-  </div>
+<body>
+<header class="compact" id="home">
+<div class="wrap top">
+<a class="brand" href="index.html"><img src="media/ixri-lockup-white.svg" width="134" height="36" alt="IXRI Lab"></a>
+<button class="menu" aria-controls="links" aria-expanded="false">Menu</button>
+<nav id="links"><a href="research.html">Research</a><a aria-current="page" href="publications.html">Publications</a><a href="people.html">People</a><a class="join" href="join.html">Join us <span>↗</span></a></nav>
 </div>
+</header>
+<main><section class="wrap">
+<div class="heading"><p class="label">Research archive</p><h1>Publications<span>.</span></h1><p>Browse papers by lab members and their collaborators. “Earlier work” covers papers published before 2026.</p></div>
+<form id="filters" role="search">
+<input type="search" name="q" aria-label="Search publications" placeholder="Search titles, authors or venues">
+<select name="year" aria-label="Year"><option value="">All years</option><option value="2026">2026</option>
+<option value="2025">2025</option>
+<option value="2024">2024</option>
+<option value="2023">2023</option>
+<option value="2022">2022</option>
+<option value="2021">2021</option></select>
+<select name="project" aria-label="Research area"><option value="">All research areas</option><option value="xrmemory">XRMemory</option>
+<option value="xr-telepresence">XR Telepresence</option>
+<option value="xr-apprenticeship">XR Apprenticeship</option></select>
+<select name="scope" aria-label="Collection"><option value="">All collections</option><option value="prior">Earlier work</option>
+<option value="collaboration">Collaborative work</option></select>
+<label><input type="checkbox" name="award"> Awards only</label><button type="reset">Reset</button></form>
+<div class="row"><strong id="count" role="status">26 papers</strong><a href="publications.bib" download>Download all BibTeX ↓</a></div>
+<div class="record" id="pub-mix3r" data-year="2026" data-projects="xrmemory" data-award="false" data-scope="collaboration">
+ <div><b>TVCG · 2026</b><small>Collaborative work</small></div>
+ <div><h3><a href="https://www.computer.org/csdl/journal/tg/5555/01/11773335/2l7od3N2b84">Mix3R: Zero-Shot Interactive 3D Scene Reconstruction from a Single Image in Mixed Reality ↗</a></h3><p>Seok-Young Kim, <strong>Dooyoung Kim</strong>, Taejun Son, Youngbin Kim, Woojin Cho, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
 
-<section class="section pub-section">
-  <div class="container">
-    <div class="pub-container">
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/mix3r.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/mix3r-main.png"><img loading="lazy" src="figures/mix3r-main.png" alt="View figure for Mix3R: Zero-Shot Interactive 3D Scene Reconstruction from a Single Image in Mixed Reality"></a></div>
+<div class="record" id="pub-deworldsg" data-year="2026" data-projects="xrmemory" data-award="false" data-scope="collaboration">
+ <div><b>ECCV · 2026</b><small>Collaborative work</small></div>
+ <div><h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-37356-4_1">DeWorldSG: Depth-Aware 3D Semantic Scene Graph Generation via World-Model Priors ↗</a></h3><p>Seok-Young Kim, Abdelrahman Elskhawy, Taewook Ha, <strong>Dooyoung Kim</strong>, Eunjae Shin, Benjamin Busam, and Woontack Woo</p><small>European Conference on Computer Vision (ECCV)</small>
 
-      <!-- 2026 -->
-      <h2 class="pub-year-header fade-in">2026</h2>
-      <ul class="pub-list">
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><img src="figures/mix3r-main.png" width="1913" height="794" alt="Mix3R zero-shot interactive 3D scene reconstruction pipeline" loading="lazy" decoding="async"></div>
-          <a class="pub-title-text" href="https://www.computer.org/csdl/journal/tg/5555/01/11773335/2l7od3N2b84" target="_blank" rel="noopener">Mix3R: Zero-Shot Interactive 3D Scene Reconstruction from a Single Image in Mixed Reality</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2026</span>
-          <span class="pub-authors">Seok-Young Kim, <strong>Dooyoung Kim</strong>, Taejun Son, Youngbin Kim, Woojin Cho, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><img src="figures/deworldsg-eccv-2026.png" alt="DeWorldSG semantic scene graph visualization" loading="lazy" decoding="async"></div>
-          <a class="pub-title-text" href="https://link.springer.com/chapter/10.1007/978-3-032-37356-4_1" target="_blank" rel="noopener">DeWorldSG: Depth-Aware 3D Semantic Scene Graph Generation via World-Model Priors</a>
-          <span class="pub-venue">European Conference on Computer Vision (ECCV) &middot; 2026</span>
-          <span class="pub-authors">Seok-Young Kim, Abdelrahman Elskhawy, Taewook Ha, <strong>Dooyoung Kim</strong>, Eunjae Shin, Benjamin Busam, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><img src="figures/ieee-ismar-2026-teaser.jpg" alt="Object-Driven Event Retrieval research teaser" loading="lazy" decoding="async"></div>
-          <a class="pub-title-text" href="https://www.computer.org/csdl/proceedings-article/ismar/2026/256500a155/2lh4rOJuUUM" target="_blank" rel="noopener">Object-Driven Event Retrieval with Assembled Object Interface for Mixed Reality Assembly Playback</a>
-          <span class="pub-venue">IEEE International Symposium on Mixed and Augmented Reality (ISMAR) &middot; 2026</span>
-          <span class="pub-authors">Selin Choi, Sun Ah Bae, <strong>Dooyoung Kim</strong>, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_affine_transformation-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="479" alt="Affine Transformation teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://ieeexplore.ieee.org/document/11520305" target="_blank" rel="noopener">Spatial Affordance-Aware Affine Transformation Between Heterogeneous Spaces for Mixed Reality Remote Collaboration</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2026</span>
-          <span class="pub-authors">Seonji Kim, <strong>Dooyoung Kim</strong>, Selin Choi, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_scene_linker-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="320" alt="SceneLinker teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://ieeexplore.ieee.org/document/11460307/" target="_blank" rel="noopener">SceneLinker: Compositional 3D Scene Generation via Semantic Scene Graph from RGB Sequences</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2026</span>
-          <span class="pub-authors">Seok-Young Kim, <strong>Dooyoung Kim</strong>, Woojin Cho, Hail Song, Suji Kang, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_task_breakpoint-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="459" alt="Task Breakpoint teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://ieeexplore.ieee.org/document/11468362" target="_blank" rel="noopener">Task Breakpoint Generation Using Origin-Centric Graph in Virtual Reality Recordings for Adaptive Playback</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2026</span>
-          <span class="pub-authors">Selin Choi, <strong>Dooyoung Kim</strong>, Taewook Ha, Seonji Kim, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_user_intention-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="489" alt="Int3DNet teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://ieeexplore.ieee.org/document/11468371" target="_blank" rel="noopener">Int3DNet: Scene&ndash;Motion Cross Attention Network for 3D Intention Prediction in Mixed Reality</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2026</span>
-          <span class="pub-authors">Taewook Ha, Woojin Cho, <strong>Dooyoung Kim</strong>, and Woontack Woo</span>
-        </li>
-      </ul>
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/deworldsg.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/deworldsg-eccv-2026.png"><img loading="lazy" src="figures/deworldsg-eccv-2026.png" alt="View figure for DeWorldSG: Depth-Aware 3D Semantic Scene Graph Generation via World-Model Priors"></a></div>
+<div class="record" id="pub-object-retrieval" data-year="2026" data-projects="xr-apprenticeship" data-award="false" data-scope="collaboration">
+ <div><b>ISMAR · 2026</b><small>Collaborative work</small></div>
+ <div><h3><a href="https://www.computer.org/csdl/proceedings-article/ismar/2026/256500a155/2lh4rOJuUUM">Object-Driven Event Retrieval with Assembled Object Interface for Mixed Reality Assembly Playback ↗</a></h3><p>Selin Choi, Sun Ah Bae, <strong>Dooyoung Kim</strong>, and Woontack Woo</p><small>IEEE International Symposium on Mixed and Augmented Reality (ISMAR)</small>
 
-      <!-- 2025 -->
-      <h2 class="pub-year-header fade-in">2025</h2>
-      <ul class="pub-list">
-        <li class="pub-item award fade-in" id="pub-viewpoint-tolerant-depth">
-          <div class="pub-teaser"><picture><img src="figures/teaser_viewpoint_tolerant-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="372" alt="Viewpoint-Tolerant teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/TVCG.2025.3616758" target="_blank" rel="noopener"><svg class="pub-award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Award" role="img"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>Viewpoint-Tolerant Depth Perception for Shared Extended Space Experience on Wall-Sized Display</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2025 &middot; <span class="pub-award-badge">Best Paper Award (Top 1%) at IEEE International Symposium on Mixed and Augmented Reality (ISMAR) 2025</span></span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong>, Jinseok Hong, Heejeong Ko, and Woontack Woo</span>
-        </li>
-        <li class="pub-item award fade-in" id="pub-visuo-tactile-feedback">
-          <div class="pub-teaser"><picture><img src="figures/teaser_visuo_tactile-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="360" alt="Visuo-Tactile teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://ieeexplore.ieee.org/document/11192599/" target="_blank" rel="noopener"><svg class="pub-award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Award" role="img"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>Visuo-Tactile Feedback with Hand Outline Styles for Modulating Affective Roughness Perception</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2025 &middot; <span class="pub-award-badge">Best Paper Award (Top 1%) at IEEE International Symposium on Mixed and Augmented Reality (ISMAR) 2025</span></span>
-          <span class="pub-authors">Minju Baeck, Yoonseok Shin, <strong>Dooyoung Kim</strong>, Hyunjin Lee, Sang Ho Yoon, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_meta_objects-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="300" alt="Meta-Objects teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/MCG.2025.3555901" target="_blank" rel="noopener">Meta-Objects: Interactive and Multisensory Virtual Objects Learned from the Real World for Use in Augmented Reality</a>
-          <span class="pub-venue">IEEE Computer Graphics and Applications (CG&amp;A) &middot; 2025</span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong>, Taewook Ha, Jinseok Hong, Seonji Kim, Selin Choi, Heejeong Ko, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_mared_propose-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="412" alt="MARED teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/ISMAR-Adjunct68609.2025.00098" target="_blank" rel="noopener">Spatio-Temporal Mixed and Augmented Reality Experience Description for Interactive Playback</a>
-          <span class="pub-venue">IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct) &middot; 2025</span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong> and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_reality_crafter-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="357" alt="RealityCrafter teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1145/3746058.3758405" target="_blank" rel="noopener">RealityCrafter: User-Guided Editable 3D Scene Generation from a Single Image in Mixed Reality</a>
-          <span class="pub-venue">Adjunct Proceedings of the ACM Symposium on User Interface Software and Technology (UIST Adjunct) &middot; 2025</span>
-          <span class="pub-authors">Seokyoung Kim, <strong>Dooyoung Kim</strong>, Taejun Son, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <a class="pub-title-text" href="https://doi.org/10.1109/VRW66409.2025.00224" target="_blank" rel="noopener">An Overview of the 1st International Workshop on Spatial Memory in XR: The Future of Memory Capture and Replay Through XR and AI (XRMemory)</a>
-          <span class="pub-venue">IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW) &middot; 2025</span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong>, Kangsoo Kim, Claudio T. Silva, Qi Sun, Dishita Turakhia, Zhu Wang, Keru Wang, Ken Perlin, Steven Feiner, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <a class="pub-title-text" href="https://ieeexplore.ieee.org/document/10973024" target="_blank" rel="noopener">Human-Scene Interaction Data Generation with Virtual Environment Using User-Centric Scene Graph</a>
-          <span class="pub-venue">IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW) &middot; 2025</span>
-          <span class="pub-authors">Taewook Ha, Selin Choi, Seonji Kim, <strong>Dooyoung Kim</strong>, and Woontack Woo</span>
-        </li>
-      </ul>
+ <div class="tags"><a href="projects/xr-apprenticeship/index.html">XR Apprenticeship</a><a href="citations/object-retrieval.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/ieee-ismar-2026-teaser.jpg"><img loading="lazy" src="figures/ieee-ismar-2026-teaser.jpg" alt="View figure for Object-Driven Event Retrieval with Assembled Object Interface for Mixed Reality Assembly Playback"></a></div>
+<div class="record" id="pub-affine-transform" data-year="2026" data-projects="xr-telepresence" data-award="false" data-scope="collaboration">
+ <div><b>TVCG · 2026</b><small>Collaborative work</small></div>
+ <div><h3><a href="https://ieeexplore.ieee.org/document/11520305">Spatial Affordance-Aware Affine Transformation Between Heterogeneous Spaces for Mixed Reality Remote Collaboration ↗</a></h3><p>Seonji Kim, <strong>Dooyoung Kim</strong>, Selin Choi, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
 
-      <!-- 2024 -->
-      <h2 class="pub-year-header fade-in">2024</h2>
-      <ul class="pub-list">
-        <li class="pub-item award fade-in" id="pub-spatial-affordance-subspace">
-          <div class="pub-teaser"><picture><img src="figures/teaser_interactable_subspace-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="400" alt="Interactable Subspace teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/ISMAR62088.2024.00142" target="_blank" rel="noopener"><svg class="pub-award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Award" role="img"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>Spatial Affordance-Aware Interactable Subspace Allocation for Mixed Reality Telepresence</a>
-          <span class="pub-venue">IEEE International Symposium on Mixed and Augmented Reality (ISMAR) &middot; 2024 &middot; <span class="pub-award-badge">Best Paper Award (Top 1%)</span></span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong>, Seonji Kim, Selin Choi, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_object_cluster-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="577" alt="Object cluster registration teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/VR58804.2024.00099" target="_blank" rel="noopener">Object Cluster Registration of Dissimilar Rooms Using Geometric Spatial Affordance Graph to Generate Shared Virtual Spaces</a>
-          <span class="pub-venue">IEEE Conference on Virtual Reality and 3D User Interfaces (VR) &middot; 2024</span>
-          <span class="pub-authors">Seonji Kim, <strong>Dooyoung Kim</strong>, Jae-eun Shin, and Woontack Woo</span>
-        </li>
-      </ul>
+ <div class="tags"><a href="projects/xr-telepresence/index.html">XR Telepresence</a><a href="citations/affine-transform.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_affine_transformation-800.jpg"><img loading="lazy" src="figures/teaser_affine_transformation-800.jpg" alt="View figure for Spatial Affordance-Aware Affine Transformation Between Heterogeneous Spaces for Mixed Reality Remote Collaboration"></a></div>
+<div class="record" id="pub-scenelinker" data-year="2026" data-projects="xrmemory" data-award="false" data-scope="collaboration">
+ <div><b>TVCG · 2026</b><small>Collaborative work</small></div>
+ <div><h3><a href="https://ieeexplore.ieee.org/document/11460307/">SceneLinker: Compositional 3D Scene Generation via Semantic Scene Graph from RGB Sequences ↗</a></h3><p>Seok-Young Kim, <strong>Dooyoung Kim</strong>, Woojin Cho, Hail Song, Suji Kang, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
 
-      <!-- 2023 -->
-      <h2 class="pub-year-header fade-in">2023</h2>
-      <ul class="pub-list">
-        <li class="pub-item award fade-in" id="pub-spatial-configuration-redirected-walking">
-          <div class="pub-teaser"><picture><img src="figures/teaser_effect_of_spatial_configuration-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="429" alt="Spatial configuration teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1007/s10055-022-00734-3" target="_blank" rel="noopener"><svg class="pub-award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Award" role="img"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>The Effects of Spatial Configuration on Relative Translation Gain Thresholds in Redirected Walking</a>
-          <span class="pub-venue">Virtual Reality &middot; 2023 &middot; <span class="pub-award-badge">Best Presentation Award (1st Prize) at Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR) 2022</span></span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong>, Seonji Kim, Jae-eun Shin, Boram Yoon, Jinwook Kim, Jeongmi Lee, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_edge_centric-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="427" alt="Edge-Centric Space Rescaling teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/ISMAR59233.2023.00098" target="_blank" rel="noopener">Edge-Centric Space Rescaling with Redirected Walking for Dissimilar Physical-Virtual Space Registration</a>
-          <span class="pub-venue">IEEE International Symposium on Mixed and Augmented Reality (ISMAR) &middot; 2023</span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong> and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_avatar_transparency-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="255" alt="Avatar transparency teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/TVCG.2023.3320258" target="_blank" rel="noopener">Effects of Avatar Transparency on Social Presence in Task-Centric Mixed Reality Remote Collaboration</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2023</span>
-          <span class="pub-authors">Boram Yoon, Jae-eun Shin, Hyung-il Kim, Seoyoung Oh, <strong>Dooyoung Kim</strong>, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_eeg_teleportation-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="636" alt="EEG VR teleportation teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1080/10447318.2022.2109248" target="_blank" rel="noopener">Exploration of the Virtual Reality Teleportation Methods Using Hand-Tracking, Eye-Tracking, and EEG</a>
-          <span class="pub-venue">International Journal of Human-Computer Interaction (IJHCI) &middot; 2023</span>
-          <span class="pub-authors">Jinwook Kim, Hyunyoung Jang, <strong>Dooyoung Kim</strong>, and Jeongmi Lee</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_holobot-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="410" alt="Holobot teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1145/3568294.3580043" target="_blank" rel="noopener">Holobot: Hologram Based Extended Reality Telepresence Robot</a>
-          <span class="pub-venue">Companion Proceedings of the ACM/IEEE International Conference on Human-Robot Interaction (HRI Companion) &middot; 2023</span>
-          <span class="pub-authors">Jinwook Kim, <strong>Dooyoung Kim</strong>, Bowon Kim, Hyunchul Kim, and Jeongmi Lee</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_ar_storytelling-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="341" alt="AR storytelling teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/TVCG.2022.3201934" target="_blank" rel="noopener">The Effects of Spatial Complexity on Narrative Experience in Space-Adaptive AR Storytelling</a>
-          <span class="pub-venue">IEEE Transactions on Visualization and Computer Graphics (TVCG) &middot; 2023</span>
-          <span class="pub-authors">Jae-eun Shin, Boram Yoon, <strong>Dooyoung Kim</strong>, and Woontack Woo</span>
-        </li>
-      </ul>
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/scenelinker.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_scene_linker-800.jpg"><img loading="lazy" src="figures/teaser_scene_linker-800.jpg" alt="View figure for SceneLinker: Compositional 3D Scene Generation via Semantic Scene Graph from RGB Sequences"></a></div>
+<div class="record" id="pub-task-breakpoints" data-year="2026" data-projects="xr-apprenticeship" data-award="false" data-scope="collaboration">
+ <div><b>TVCG · 2026</b><small>Collaborative work</small></div>
+ <div><h3><a href="https://ieeexplore.ieee.org/document/11468362">Task Breakpoint Generation Using Origin-Centric Graph in Virtual Reality Recordings for Adaptive Playback ↗</a></h3><p>Selin Choi, <strong>Dooyoung Kim</strong>, Taewook Ha, Seonji Kim, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
 
-      <!-- 2022 -->
-      <h2 class="pub-year-header fade-in">2022</h2>
-      <ul class="pub-list">
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_device_and_spatial_layout-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="452" alt="Device and spatial layout teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/ISMAR55827.2022.00055" target="_blank" rel="noopener">The Effects of Device and Spatial Layout on Social Presence During a Dynamic Remote Collaboration Task in Mixed Reality</a>
-          <span class="pub-venue">IEEE International Symposium on Mixed and Augmented Reality (ISMAR) &middot; 2022</span>
-          <span class="pub-authors">Jae-eun Shin, Boram Yoon, <strong>Dooyoung Kim</strong>, Hyung-il Kim, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_effect_of_virtual_room_size-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="247" alt="Virtual Room Size teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/VR51125.2022.00057" target="_blank" rel="noopener">Effects of Virtual Room Size and Objects on Relative Translation Gain Thresholds in Redirected Walking</a>
-          <span class="pub-venue">IEEE Conference on Virtual Reality and 3D User Interfaces (VR) &middot; 2022</span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong>, Jinwook Kim, Jae-eun Shin, Boram Yoon, Jeongmi Lee, and Woontack Woo</span>
-        </li>
-      </ul>
+ <div class="tags"><a href="projects/xr-apprenticeship/index.html">XR Apprenticeship</a><a href="citations/task-breakpoints.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_task_breakpoint-800.jpg"><img loading="lazy" src="figures/teaser_task_breakpoint-800.jpg" alt="View figure for Task Breakpoint Generation Using Origin-Centric Graph in Virtual Reality Recordings for Adaptive Playback"></a></div>
+<div class="record" id="pub-int3dnet" data-year="2026" data-projects="xrmemory" data-award="false" data-scope="collaboration">
+ <div><b>TVCG · 2026</b><small>Collaborative work</small></div>
+ <div><h3><a href="https://ieeexplore.ieee.org/document/11468371">Int3DNet: Scene–Motion Cross Attention Network for 3D Intention Prediction in Mixed Reality ↗</a></h3><p>Taewook Ha, Woojin Cho, <strong>Dooyoung Kim</strong>, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
 
-      <!-- 2021 -->
-      <h2 class="pub-year-header fade-in">2021</h2>
-      <ul class="pub-list">
-        <li class="pub-item award fade-in" id="pub-space-adaptive-augmentation">
-          <div class="pub-teaser"><picture><img src="figures/teaser_space_adaptive-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="366" alt="Space-adaptive augmentation teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1145/3411764.3445675" target="_blank" rel="noopener"><svg class="pub-award-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Award" role="img"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>A User-Oriented Approach to Space-Adaptive Augmentation: The Effects of Spatial Affordance on Narrative Experience in an Augmented Reality Detective Game</a>
-          <span class="pub-venue">ACM Conference on Human Factors in Computing Systems (CHI) &middot; 2021 &middot; <span class="pub-award-badge">Honorable Mention Award (Top 5%)</span></span>
-          <span class="pub-authors">Jae-eun Shin, Boram Yoon, <strong>Dooyoung Kim</strong>, and Woontack Woo</span>
-        </li>
-        <li class="pub-item fade-in">
-          <div class="pub-teaser"><picture><img src="figures/teaser_adjusting_relative_translation-800.jpg" sizes="(max-width: 600px) 92vw, (max-width: 720px) 88vw, 720px" width="1200" height="403" alt="Adjusting Relative Translation Gains teaser" loading="lazy" decoding="async"></picture></div>
-          <a class="pub-title-text" href="https://doi.org/10.1109/VR50410.2021.00091" target="_blank" rel="noopener">Adjusting Relative Translation Gains According to Space Size in Redirected Walking for Mixed Reality Mutual Space Generation</a>
-          <span class="pub-venue">IEEE Conference on Virtual Reality and 3D User Interfaces (VR) &middot; 2021</span>
-          <span class="pub-authors"><strong>Dooyoung Kim</strong>, Jae-eun Shin, Jeongmi Lee, and Woontack Woo</span>
-        </li>
-      </ul>
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/int3dnet.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_user_intention-800.jpg"><img loading="lazy" src="figures/teaser_user_intention-800.jpg" alt="View figure for Int3DNet: Scene–Motion Cross Attention Network for 3D Intention Prediction in Mixed Reality"></a></div>
+<div class="record" id="pub-viewpoint-tolerant-depth" data-year="2025" data-projects="xr-telepresence" data-award="true" data-scope="prior">
+ <div><b>TVCG · 2025</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/TVCG.2025.3616758">Viewpoint-Tolerant Depth Perception for Shared Extended Space Experience on Wall-Sized Display ↗</a></h3><p><strong>Dooyoung Kim</strong>, Jinseok Hong, Heejeong Ko, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
+ <strong class="award">Best Paper Award (Top 1%) at IEEE International Symposium on Mixed and Augmented Reality (ISMAR) 2025</strong>
+ <div class="tags"><a href="projects/xr-telepresence/index.html">XR Telepresence</a><a href="citations/viewpoint-tolerant-depth.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_viewpoint_tolerant-800.jpg"><img loading="lazy" src="figures/teaser_viewpoint_tolerant-800.jpg" alt="View figure for Viewpoint-Tolerant Depth Perception for Shared Extended Space Experience on Wall-Sized Display"></a></div>
+<div class="record" id="pub-visuo-tactile-feedback" data-year="2025" data-projects="" data-award="true" data-scope="prior">
+ <div><b>TVCG · 2025</b><small>Earlier work</small></div>
+ <div><h3><a href="https://ieeexplore.ieee.org/document/11192599/">Visuo-Tactile Feedback with Hand Outline Styles for Modulating Affective Roughness Perception ↗</a></h3><p>Minju Baeck, Yoonseok Shin, <strong>Dooyoung Kim</strong>, Hyunjin Lee, Sang Ho Yoon, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
+ <strong class="award">Best Paper Award (Top 1%) at IEEE International Symposium on Mixed and Augmented Reality (ISMAR) 2025</strong>
+ <div class="tags"><a href="citations/visuo-tactile-feedback.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_visuo_tactile-800.jpg"><img loading="lazy" src="figures/teaser_visuo_tactile-800.jpg" alt="View figure for Visuo-Tactile Feedback with Hand Outline Styles for Modulating Affective Roughness Perception"></a></div>
+<div class="record" id="pub-meta-objects" data-year="2025" data-projects="" data-award="false" data-scope="prior">
+ <div><b>CG&amp;A · 2025</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/MCG.2025.3555901">Meta-Objects: Interactive and Multisensory Virtual Objects Learned from the Real World for Use in Augmented Reality ↗</a></h3><p><strong>Dooyoung Kim</strong>, Taewook Ha, Jinseok Hong, Seonji Kim, Selin Choi, Heejeong Ko, and Woontack Woo</p><small>IEEE Computer Graphics and Applications (CG&amp;A)</small>
 
-    </div>
-  </div>
-</section>
+ <div class="tags"><a href="citations/meta-objects.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_meta_objects-800.jpg"><img loading="lazy" src="figures/teaser_meta_objects-800.jpg" alt="View figure for Meta-Objects: Interactive and Multisensory Virtual Objects Learned from the Real World for Use in Augmented Reality"></a></div>
+<div class="record" id="pub-mar-description" data-year="2025" data-projects="xrmemory" data-award="false" data-scope="prior">
+ <div><b>ISMAR-Adjunct · 2025</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/ISMAR-Adjunct68609.2025.00098">Spatio-Temporal Mixed and Augmented Reality Experience Description for Interactive Playback ↗</a></h3><p><strong>Dooyoung Kim</strong> and Woontack Woo</p><small>IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)</small>
 
-<footer class="footer main-footer">
-  <div class="container">
-    <div class="footer-bottom">
-      <p>&copy; 2026 IXRI Lab · La Trobe University, Melbourne</p>
-    </div>
-  </div>
-</footer>
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/mar-description.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_mared_propose-800.jpg"><img loading="lazy" src="figures/teaser_mared_propose-800.jpg" alt="View figure for Spatio-Temporal Mixed and Augmented Reality Experience Description for Interactive Playback"></a></div>
+<div class="record" id="pub-realitycrafter" data-year="2025" data-projects="xrmemory" data-award="false" data-scope="prior">
+ <div><b>UIST Adjunct · 2025</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1145/3746058.3758405">RealityCrafter: User-Guided Editable 3D Scene Generation from a Single Image in Mixed Reality ↗</a></h3><p>Seokyoung Kim, <strong>Dooyoung Kim</strong>, Taejun Son, and Woontack Woo</p><small>Adjunct Proceedings of the ACM Symposium on User Interface Software and Technology (UIST Adjunct)</small>
 
-<script src="assets/site.js?v=5" defer></script>
-<script src="assets/pubs-filter.js" defer></script>
-</body>
-</html>
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/realitycrafter.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_reality_crafter-800.jpg"><img loading="lazy" src="figures/teaser_reality_crafter-800.jpg" alt="View figure for RealityCrafter: User-Guided Editable 3D Scene Generation from a Single Image in Mixed Reality"></a></div>
+<div class="record" id="pub-xrmemory-workshop" data-year="2025" data-projects="xrmemory" data-award="false" data-scope="prior">
+ <div><b>VRW · 2025</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/VRW66409.2025.00224">An Overview of the 1st International Workshop on Spatial Memory in XR: The Future of Memory Capture and Replay Through XR and AI (XRMemory) ↗</a></h3><p><strong>Dooyoung Kim</strong>, Kangsoo Kim, Claudio T. Silva, Qi Sun, Dishita Turakhia, Zhu Wang, Keru Wang, Ken Perlin, Steven Feiner, and Woontack Woo</p><small>IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)</small>
+
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/xrmemory-workshop.bib" download>BibTeX ↓</a></div></div>
+ </div>
+<div class="record" id="pub-interaction-data" data-year="2025" data-projects="xrmemory" data-award="false" data-scope="prior">
+ <div><b>VRW · 2025</b><small>Earlier work</small></div>
+ <div><h3><a href="https://ieeexplore.ieee.org/document/10973024">Human-Scene Interaction Data Generation with Virtual Environment Using User-Centric Scene Graph ↗</a></h3><p>Taewook Ha, Selin Choi, Seonji Kim, <strong>Dooyoung Kim</strong>, and Woontack Woo</p><small>IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)</small>
+
+ <div class="tags"><a href="projects/xrmemory/index.html">XRMemory</a><a href="citations/interaction-data.bib" download>BibTeX ↓</a></div></div>
+ </div>
+<div class="record" id="pub-spatial-affordance-subspace" data-year="2024" data-projects="xr-telepresence" data-award="true" data-scope="prior">
+ <div><b>ISMAR · 2024</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/ISMAR62088.2024.00142">Spatial Affordance-Aware Interactable Subspace Allocation for Mixed Reality Telepresence ↗</a></h3><p><strong>Dooyoung Kim</strong>, Seonji Kim, Selin Choi, and Woontack Woo</p><small>IEEE International Symposium on Mixed and Augmented Reality (ISMAR)</small>
+ <strong class="award">Best Paper Award (Top 1%)</strong>
+ <div class="tags"><a href="projects/xr-telepresence/index.html">XR Telepresence</a><a href="citations/spatial-affordance-subspace.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_interactable_subspace-800.jpg"><img loading="lazy" src="figures/teaser_interactable_subspace-800.jpg" alt="View figure for Spatial Affordance-Aware Interactable Subspace Allocation for Mixed Reality Telepresence"></a></div>
+<div class="record" id="pub-object-registration" data-year="2024" data-projects="xr-telepresence" data-award="false" data-scope="prior">
+ <div><b>VR · 2024</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/VR58804.2024.00099">Object Cluster Registration of Dissimilar Rooms Using Geometric Spatial Affordance Graph to Generate Shared Virtual Spaces ↗</a></h3><p>Seonji Kim, <strong>Dooyoung Kim</strong>, Jae-eun Shin, and Woontack Woo</p><small>IEEE Conference on Virtual Reality and 3D User Interfaces (VR)</small>
+
+ <div class="tags"><a href="projects/xr-telepresence/index.html">XR Telepresence</a><a href="citations/object-registration.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_object_cluster-800.jpg"><img loading="lazy" src="figures/teaser_object_cluster-800.jpg" alt="View figure for Object Cluster Registration of Dissimilar Rooms Using Geometric Spatial Affordance Graph to Generate Shared Virtual Spaces"></a></div>
+<div class="record" id="pub-spatial-configuration-redirected-walking" data-year="2023" data-projects="" data-award="true" data-scope="prior">
+ <div><b>Virtual Reality · 2023</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1007/s10055-022-00734-3">The Effects of Spatial Configuration on Relative Translation Gain Thresholds in Redirected Walking ↗</a></h3><p><strong>Dooyoung Kim</strong>, Seonji Kim, Jae-eun Shin, Boram Yoon, Jinwook Kim, Jeongmi Lee, and Woontack Woo</p><small>Virtual Reality</small>
+ <strong class="award">Best Presentation Award (1st Prize) at Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR) 2022</strong>
+ <div class="tags"><a href="citations/spatial-configuration-redirected-walking.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_effect_of_spatial_configuration-800.jpg"><img loading="lazy" src="figures/teaser_effect_of_spatial_configuration-800.jpg" alt="View figure for The Effects of Spatial Configuration on Relative Translation Gain Thresholds in Redirected Walking"></a></div>
+<div class="record" id="pub-edge-centric" data-year="2023" data-projects="" data-award="false" data-scope="prior">
+ <div><b>ISMAR · 2023</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/ISMAR59233.2023.00098">Edge-Centric Space Rescaling with Redirected Walking for Dissimilar Physical-Virtual Space Registration ↗</a></h3><p><strong>Dooyoung Kim</strong> and Woontack Woo</p><small>IEEE International Symposium on Mixed and Augmented Reality (ISMAR)</small>
+
+ <div class="tags"><a href="citations/edge-centric.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_edge_centric-800.jpg"><img loading="lazy" src="figures/teaser_edge_centric-800.jpg" alt="View figure for Edge-Centric Space Rescaling with Redirected Walking for Dissimilar Physical-Virtual Space Registration"></a></div>
+<div class="record" id="pub-avatar-transparency" data-year="2023" data-projects="xr-telepresence" data-award="false" data-scope="prior">
+ <div><b>TVCG · 2023</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/TVCG.2023.3320258">Effects of Avatar Transparency on Social Presence in Task-Centric Mixed Reality Remote Collaboration ↗</a></h3><p>Boram Yoon, Jae-eun Shin, Hyung-il Kim, Seoyoung Oh, <strong>Dooyoung Kim</strong>, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
+
+ <div class="tags"><a href="projects/xr-telepresence/index.html">XR Telepresence</a><a href="citations/avatar-transparency.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_avatar_transparency-800.jpg"><img loading="lazy" src="figures/teaser_avatar_transparency-800.jpg" alt="View figure for Effects of Avatar Transparency on Social Presence in Task-Centric Mixed Reality Remote Collaboration"></a></div>
+<div class="record" id="pub-teleportation" data-year="2023" data-projects="" data-award="false" data-scope="prior">
+ <div><b>IJHCI · 2023</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1080/10447318.2022.2109248">Exploration of the Virtual Reality Teleportation Methods Using Hand-Tracking, Eye-Tracking, and EEG ↗</a></h3><p>Jinwook Kim, Hyunyoung Jang, <strong>Dooyoung Kim</strong>, and Jeongmi Lee</p><small>International Journal of Human-Computer Interaction (IJHCI)</small>
+
+ <div class="tags"><a href="citations/teleportation.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_eeg_teleportation-800.jpg"><img loading="lazy" src="figures/teaser_eeg_teleportation-800.jpg" alt="View figure for Exploration of the Virtual Reality Teleportation Methods Using Hand-Tracking, Eye-Tracking, and EEG"></a></div>
+<div class="record" id="pub-holobot" data-year="2023" data-projects="xr-telepresence" data-award="false" data-scope="prior">
+ <div><b>HRI Companion · 2023</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1145/3568294.3580043">Holobot: Hologram Based Extended Reality Telepresence Robot ↗</a></h3><p>Jinwook Kim, <strong>Dooyoung Kim</strong>, Bowon Kim, Hyunchul Kim, and Jeongmi Lee</p><small>Companion Proceedings of the ACM/IEEE International Conference on Human-Robot Interaction (HRI Companion)</small>
+
+ <div class="tags"><a href="projects/xr-telepresence/index.html">XR Telepresence</a><a href="citations/holobot.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_holobot-800.jpg"><img loading="lazy" src="figures/teaser_holobot-800.jpg" alt="View figure for Holobot: Hologram Based Extended Reality Telepresence Robot"></a></div>
+<div class="record" id="pub-spatial-complexity" data-year="2023" data-projects="" data-award="false" data-scope="prior">
+ <div><b>TVCG · 2023</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/TVCG.2022.3201934">The Effects of Spatial Complexity on Narrative Experience in Space-Adaptive AR Storytelling ↗</a></h3><p>Jae-eun Shin, Boram Yoon, <strong>Dooyoung Kim</strong>, and Woontack Woo</p><small>IEEE Transactions on Visualization and Computer Graphics (TVCG)</small>
+
+ <div class="tags"><a href="citations/spatial-complexity.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_ar_storytelling-800.jpg"><img loading="lazy" src="figures/teaser_ar_storytelling-800.jpg" alt="View figure for The Effects of Spatial Complexity on Narrative Experience in Space-Adaptive AR Storytelling"></a></div>
+<div class="record" id="pub-spatial-layout" data-year="2022" data-projects="" data-award="false" data-scope="prior">
+ <div><b>ISMAR · 2022</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/ISMAR55827.2022.00055">The Effects of Device and Spatial Layout on Social Presence During a Dynamic Remote Collaboration Task in Mixed Reality ↗</a></h3><p>Jae-eun Shin, Boram Yoon, <strong>Dooyoung Kim</strong>, Hyung-il Kim, and Woontack Woo</p><small>IEEE International Symposium on Mixed and Augmented Reality (ISMAR)</small>
+
+ <div class="tags"><a href="citations/spatial-layout.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_device_and_spatial_layout-800.jpg"><img loading="lazy" src="figures/teaser_device_and_spatial_layout-800.jpg" alt="View figure for The Effects of Device and Spatial Layout on Social Presence During a Dynamic Remote Collaboration Task in Mixed Reality"></a></div>
+<div class="record" id="pub-virtual-room" data-year="2022" data-projects="" data-award="false" data-scope="prior">
+ <div><b>VR · 2022</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/VR51125.2022.00057">Effects of Virtual Room Size and Objects on Relative Translation Gain Thresholds in Redirected Walking ↗</a></h3><p><strong>Dooyoung Kim</strong>, Jinwook Kim, Jae-eun Shin, Boram Yoon, Jeongmi Lee, and Woontack Woo</p><small>IEEE Conference on Virtual Reality and 3D User Interfaces (VR)</small>
+
+ <div class="tags"><a href="citations/virtual-room.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_effect_of_virtual_room_size-800.jpg"><img loading="lazy" src="figures/teaser_effect_of_virtual_room_size-800.jpg" alt="View figure for Effects of Virtual Room Size and Objects on Relative Translation Gain Thresholds in Redirected Walking"></a></div>
+<div class="record" id="pub-space-adaptive-augmentation" data-year="2021" data-projects="" data-award="true" data-scope="prior">
+ <div><b>CHI · 2021</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1145/3411764.3445675">A User-Oriented Approach to Space-Adaptive Augmentation: The Effects of Spatial Affordance on Narrative Experience in an Augmented Reality Detective Game ↗</a></h3><p>Jae-eun Shin, Boram Yoon, <strong>Dooyoung Kim</strong>, and Woontack Woo</p><small>ACM Conference on Human Factors in Computing Systems (CHI)</small>
+ <strong class="award">Honorable Mention Award (Top 5%)</strong>
+ <div class="tags"><a href="citations/space-adaptive-augmentation.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_space_adaptive-800.jpg"><img loading="lazy" src="figures/teaser_space_adaptive-800.jpg" alt="View figure for A User-Oriented Approach to Space-Adaptive Augmentation: The Effects of Spatial Affordance on Narrative Experience in an Augmented Reality Detective Game"></a></div>
+<div class="record" id="pub-translation-gains" data-year="2021" data-projects="xr-telepresence" data-award="false" data-scope="prior">
+ <div><b>VR · 2021</b><small>Earlier work</small></div>
+ <div><h3><a href="https://doi.org/10.1109/VR50410.2021.00091">Adjusting Relative Translation Gains According to Space Size in Redirected Walking for Mixed Reality Mutual Space Generation ↗</a></h3><p><strong>Dooyoung Kim</strong>, Jae-eun Shin, Jeongmi Lee, and Woontack Woo</p><small>IEEE Conference on Virtual Reality and 3D User Interfaces (VR)</small>
+
+ <div class="tags"><a href="projects/xr-telepresence/index.html">XR Telepresence</a><a href="citations/translation-gains.bib" download>BibTeX ↓</a></div></div>
+ <a href="figures/teaser_adjusting_relative_translation-800.jpg"><img loading="lazy" src="figures/teaser_adjusting_relative_translation-800.jpg" alt="View figure for Adjusting Relative Translation Gains According to Space Size in Redirected Walking for Mixed Reality Mutual Space Generation"></a></div></section></main>
+<footer id="join"><div class="wrap"><p class="label">Join us</p><h2>Work with IXRI Lab<span>.</span></h2>
+<p>Interested in a research project or collaboration? Tell us what you want to study and what you’ve tried so far.</p>
+<a href="mailto:D.Kim@latrobe.edu.au">D.Kim@latrobe.edu.au ↗</a>
+<div class="row"><small>© 2026 IXRI Lab · La Trobe University, Melbourne</small><a href="brand.html">Brand guide</a><a href="#home">Back to top ↑</a></div>
+</div></footer>
+<dialog aria-labelledby="demo-title"><div class="row"><strong id="demo-title"></strong><button aria-label="Close video">×</button></div><video controls playsinline></video></dialog>
+</body></html>

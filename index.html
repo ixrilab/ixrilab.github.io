@@ -3,147 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IXRI Lab — Interactive XR Intelligence</title>
-<meta name="description" content="The Interactive XR Intelligence Lab at La Trobe University studies spatial memory, XR telepresence, digital selves and human demonstrations for robotics.">
-<link rel="icon" href="assets/ixri.svg">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/editorial.css">
-<link rel="stylesheet" href="lab.css?v=3">
+<link rel="icon" href="media/ixri-micro.svg">
+<meta name="description" content="IXRI Lab · Interactive XR Intelligence Lab at La Trobe University, Melbourne.">
+<title>IXRI Lab — Interactive XR Intelligence Lab</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="lab.js"></script>
 </head>
-<body class="editorial-site">
-<nav class="nav">
-  <div class="container-wide nav-inner">
-    <a href="#top" class="nav-logo" aria-label="IXRI Lab home">
-      <img src="assets/ixri.svg" width="20" height="21" alt="">
-      <span class="nav-wordmark">IXRI Lab</span>
-    </a>
-    <div class="nav-links" data-spy="links">
-      <a href="#top" class="is-active" data-spy-target="#top">Home</a>
-      <a href="#research" data-spy-target="#research">Research</a>
-      <a href="/publications.html">Publications</a>
-      <a href="/people.html">People</a>
-      <a href="#contact" data-spy-target="#contact">Contact</a>
-    </div>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-
-<header class="hero personal-hero" id="top">
-  <div class="container hero-stack">
-    <div class="hero-intro" id="heroIntro">
-      <div class="logo-anim-container" id="logoAnim">
-        <svg id="animSvg" viewBox="-120 0 820 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="agrad" gradientUnits="userSpaceOnUse" x1="89" y1="0" x2="491" y2="0">
-              <stop offset="0%" stop-color="#050E3C" />
-              <stop offset="25%" stop-color="#002455" />
-              <stop offset="50%" stop-color="#4A1942" />
-              <stop offset="75%" stop-color="#FF3838" />
-              <stop offset="100%" stop-color="#DC0000" />
-            </linearGradient>
-          </defs>
-          <text id="tL1" x="280" y="272" text-anchor="end" font-family="Inter,-apple-system,sans-serif" font-size="54" font-weight="600" fill="#1d1d1f" opacity="0"></text>
-          <text id="tL2" x="280" y="332" text-anchor="end" font-family="Inter,-apple-system,sans-serif" font-size="54" font-weight="600" fill="#1d1d1f" opacity="0"></text>
-          <text id="tR1" x="300" y="272" text-anchor="start" font-family="Inter,-apple-system,sans-serif" font-size="54" font-weight="600" fill="#DC0000" opacity="0"></text>
-          <text id="tR2" x="300" y="332" text-anchor="start" font-family="Inter,-apple-system,sans-serif" font-size="54" font-weight="600" fill="#DC0000" opacity="0"></text>
-          <path id="c1" d="M89 126 C241 126 339 477 491 477" stroke="url(#agrad)" stroke-width="51" stroke-linecap="butt" fill="none" opacity="0" />
-          <path id="c2" d="M89 477 C241 477 339 126 491 126" stroke="url(#agrad)" stroke-width="51" stroke-linecap="butt" fill="none" opacity="0" />
-          <rect id="bL" x="89" y="117" width="49" height="365" fill="#1d1d1f" opacity="0" />
-          <rect id="bR" x="442" y="117" width="49" height="365" fill="#DC0000" opacity="0" />
-          <rect id="gL" x="89" y="117" width="49" height="365" fill="url(#agrad)" opacity="0" />
-          <rect id="gR" x="442" y="117" width="49" height="365" fill="url(#agrad)" opacity="0" />
-        </svg>
-      </div>
-      <h1 id="heroH1"><span class="hero-h1-inner">Connecting Intelligences<br>beyond Boundaries</span></h1>
-    </div>
-    <div class="hero-content">
-      <div class="hero-content-inner">
-        <p class="hero-sub">Interactive XR Intelligence Lab</p>
-        <p class="hero-desc">At La Trobe University, we study how people use XR to revisit experiences, collaborate across distances and share what they know with AI.</p>
-      </div>
-    </div>
-  </div>
+<body>
+<header id="home">
+<div class="wrap top">
+<a class="brand" aria-current="page" href="index.html"><img src="media/ixri-lockup-white.svg" width="134" height="36" alt="IXRI Lab"></a>
+<button class="menu" aria-controls="links" aria-expanded="false">Menu</button>
+<nav id="links"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="people.html">People</a><a class="join" href="join.html">Join us <span>↗</span></a></nav>
+</div>
+<div class="wrap intro">
+<p class="kicker"><i></i>La Trobe University <b> / </b> Melbourne</p>
+<h1>Interactive XR<br>Intelligence Lab<span>.</span></h1>
+<p class="motto">Connecting Intelligences beyond Boundaries</p>
+<button class="play" data-reel><span class="triangle"></span> Watch showreel <small>00:15</small></button>
+</div>
+<div class="wrap tail"><a href="#research"><span>↓</span> Explore our research</a><div>XRMemory <b>/</b> Concept illustration</div></div>
 </header>
-
 <main>
-  <section id="research" class="section-block section-light">
-    <div class="container">
-      <div class="section-heading focus-heading">
-        <p class="profile-kicker">Research</p>
-      </div>
-      <div class="focus-grid">
-        <article class="focus-card">
-          <img src="XRMemory.jpg" alt="XRMemory" loading="lazy">
-          <div>
-            <p class="focus-domain">Human-Computer Interaction · Immersive Media · Spatial Computing</p>
-            <h3><a href="/research.html#xrmemory">XRMemory</a></h3>
-            <p>What does a recording need to preserve so someone can revisit an experience in a different space? Our survey examines what XR systems capture and how people interact with a recorded scene during replay.</p>
-          </div>
-        </article>
-        <article class="focus-card">
-          <picture>
-
-            <img src="teaser_interactable_subspace.jpg"
-
-                 sizes="(max-width: 720px) calc(100vw - 32px), 190px"
-                 width="800" height="267"
-                 alt="Shared interaction spaces connecting remote participants in AR and VR"
-                 style="object-fit:contain;"
-                 loading="lazy" decoding="async">
-          </picture>
-          <div>
-            <p class="focus-domain">XR · Remote Collaboration · Social Presence</p>
-            <h3><a href="/research.html#xr-telepresence">XR Telepresence</a></h3>
-            <p>Connect people across distant places through shared XR spaces, adapting spatial layouts and avatar representations to support remote collaboration and social presence.</p>
-          </div>
-        </article>
-        <article class="focus-card">
-          <img src="ultimate_selfie.jpg" alt="Ultimate Selfie" loading="lazy">
-          <div>
-            <p class="focus-domain">Human-Centered AI · Human-AI Interaction</p>
-            <h3><a href="/research.html#ultimate-selfie">Ultimate Selfie</a></h3>
-            <p>Explore digital selves that work independently alongside their human counterparts, then synchronize experiences and knowledge so both can learn from each other.</p>
-          </div>
-        </article>
-        <article class="focus-card">
-          <picture>
-            <img src="physical-ai-embodiment-transfer-v3.jpg"
-
-                 sizes="(max-width: 720px) calc(100vw - 32px), 190px"
-                 width="800" height="450"
-                 alt="Joint graphs over a human and three robots show how each body approaches an identical lever"
-                 loading="lazy" decoding="async">
-          </picture>
-          <div>
-            <p class="focus-domain">Physical AI · Spatial Memory · Human-Robot Interaction</p>
-            <h3><a href="/research.html#physical-ai">XR for Physical AI</a></h3>
-            <p>Use XR to record tacit human know-how alongside task goals, actions, and their spatial context. Adapt those demonstrations to different robot bodies and use them as training data for Physical AI.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="section-block section-gradient">
-    <div class="join-inner fade-in">
-      <p class="join-motto">Interested in collaborating?</p>
-      <p class="join-motto-sub">We welcome students, researchers, and partners interested in XR, AI, and human-centered intelligent systems.</p>
-      <a href="mailto:D.Kim@latrobe.edu.au" class="btn-pill">Contact IXRI Lab</a>
-    </div>
-  </section>
-</main>
-
-<footer class="footer main-footer">
-  <div class="container">
-    <div class="footer-bottom">
-      <p>&copy; 2026 IXRI Lab · La Trobe University, Melbourne</p>
-    </div>
-  </div>
-</footer>
-
-<script src="assets/site.js?v=5" defer></script>
-<script src="assets/hero-intro.js" defer></script>
-</body>
-</html>
+<section id="research" class="wrap">
+<p class="label">Research</p>
+<div class="lead"><h2>What makes human<br>experience transferable?</h2>
+<p>We build XR and AI systems to study what people can learn from each other when they work in different places or at different times.</p></div>
+<div class="projects"><article id="xrmemory"><button data-demo="xrmemory" aria-label="Play XRMemory demo"><img src="media/xrmemory-quest-replay.jpg" alt="A recorded player reappears by a puzzle table"><span class="triangle"></span></button><h3>XRMemory</h3><p>What should we record so someone can replay an action in a different room?</p><a href="projects/xrmemory/index.html">Explore the work →</a></article>
+<article id="xr-telepresence"><button data-demo="rover" aria-label="Play XR Telepresence demo"><img src="media/transpace-rover-views.jpg" alt="Two remote collaborators assembling a Mars rover"><span class="triangle"></span></button><h3>XR Telepresence</h3><p>How can two people work on the same object when their rooms have different layouts?</p><a href="projects/xr-telepresence/index.html">Explore the work →</a></article>
+<article id="xr-apprenticeship"><button data-demo="assembly" aria-label="Play XR Apprenticeship demo"><img src="media/assembly-playback.jpg" alt="Retrieving a drone assembly step in mixed reality"><span class="triangle"></span></button><h3>XR Apprenticeship</h3><p>When does an expert’s demonstration help a learner solve a new problem without guidance?</p><a href="projects/xr-apprenticeship/index.html">Explore the work →</a></article></div></section>
+<section id="publications"><div class="wrap">
+<p class="label">Publications</p><div class="row"><h2>Selected papers</h2><a href="publications.html">All publications →</a></div>
+<a class="paper" href="https://www.computer.org/csdl/journal/tg/5555/01/11773335/2l7od3N2b84"><small>TVCG 2026</small><div>Mix3R: Zero-Shot Interactive 3D Scene Reconstruction from a Single Image in Mixed Reality<small>Seok-Young Kim, <strong>Dooyoung Kim</strong>, Taejun Son, Youngbin Kim, Woojin Cho, and Woontack Woo</small></div><span>↗</span></a>
+<a class="paper" href="https://www.computer.org/csdl/proceedings-article/ismar/2026/256500a155/2lh4rOJuUUM"><small>ISMAR 2026</small><div>Object-Driven Event Retrieval with Assembled Object Interface for Mixed Reality Assembly Playback<small>Selin Choi, Sun Ah Bae, <strong>Dooyoung Kim</strong>, and Woontack Woo</small></div><span>↗</span></a>
+<a class="paper" href="https://doi.org/10.1109/ISMAR62088.2024.00142"><small>ISMAR 2024</small><div>Spatial Affordance-Aware Interactable Subspace Allocation for Mixed Reality Telepresence<small><strong>Dooyoung Kim</strong>, Seonji Kim, Selin Choi, and Woontack Woo</small></div><span>↗</span></a></div></section>
+<section class="wrap people" id="people">
+<div><p class="label">People</p><h2>Our team</h2><a class="more" href="people.html">Meet everyone →</a></div>
+<div class="team"><a href="people.html#director"><img loading="lazy" src="media/profile_v1.jpg" alt=""><div>Dooyoung Kim →<small>Lecturer, La Trobe University</small></div></a>
+<div>Hyoeun Kim<small>Master’s Student</small></div>
+<div>Matt Harvey<small>Master’s Student</small></div></div></section>
+<section class="wrap people ruled"><div><p class="label">News</p><h2>Lab updates</h2></div><div><div class="update"><small>Oct 2026</small><a href="https://xrmemory.org/workshop/vr2027/">5th XRMemory Workshop Accepted at IEEE VR 2027 ↗</a></div>
+<div class="update"><small>Oct 2026</small><a href="https://xrmemory.org/workshop/ismar2026/">4th XRMemory Workshop at IEEE ISMAR 2026 ↗</a></div></div></section></main>
+<footer id="join"><div class="wrap"><p class="label">Join us</p><h2>Work with IXRI Lab<span>.</span></h2>
+<p>Interested in a research project or collaboration? Tell us what you want to study and what you’ve tried so far.</p>
+<a href="mailto:D.Kim@latrobe.edu.au">D.Kim@latrobe.edu.au ↗</a>
+<div class="row"><small>© 2026 IXRI Lab · La Trobe University, Melbourne</small><a href="brand.html">Brand guide</a><a href="#home">Back to top ↑</a></div>
+</div></footer>
+<dialog aria-labelledby="demo-title"><div class="row"><strong id="demo-title"></strong><button aria-label="Close video">×</button></div><video controls playsinline></video></dialog>
+</body></html>
