@@ -1,0 +1,36 @@
+.tr-wrap {max-width:850px;margin:0 auto;color:var(--text,#203047);line-height:1.65;padding:clamp(16px,3vw,36px) 0}
+.tr-wrap * {box-sizing:border-box}
+.tr-wrap .tr-kicker {font-size:.77rem;font-weight:750;letter-spacing:.13em;color:#4266a4;margin:0 0 .35rem}
+.tr-wrap h1 {font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.2;margin:.1rem 0 1.2rem}
+.tr-wrap h2 {font-size:1.18rem;margin:0 0 .5rem;line-height:1.4}
+.tr-wrap p {margin:.45rem 0 .85rem}
+.tr-wrap .tr-progress {list-style:none;display:flex;gap:.5rem;padding:0;margin:0 0 1.5rem;flex-wrap:wrap}
+.tr-progress li {flex:1 1 145px;border:1px solid #d5dfeb;border-radius:10px;padding:.6rem .8rem;color:#54647b;font-size:.88rem;background:#f6f8fc}
+.tr-progress li span {display:inline-grid;place-items:center;border-radius:50%;width:1.6rem;height:1.6rem;background:#e2e8f1;margin-right:.25rem;font-weight:700}
+.tr-progress .current {border-color:#4266a4;color:#234b86;background:#edf3ff;font-weight:700}
+.tr-progress .current span {background:#315d9e;color:white}
+.tr-progress .complete span {background:#d6eee1;color:#196141}
+.tr-wrap .tr-card {border:1px solid #d9e2ed;background:#fff;border-radius:14px;padding:clamp(14px,2.5vw,24px);margin:1rem 0}
+.tr-card ol {padding-left:1.5rem;margin:.5rem 0}
+.tr-card li {padding:.2rem 0}
+.tr-wrap a {color:#255c9f;text-decoration:underline;text-underline-offset:3px}
+.tr-wrap .tr-check,.tr-wrap .tr-option {display:flex;align-items:flex-start;gap:.65rem;cursor:pointer}
+.tr-wrap .tr-check {background:#eef4ff;border:1px solid #cbdaf0;padding:1rem;border-radius:10px;font-weight:600}
+.tr-wrap input[type=checkbox],.tr-wrap input[type=radio] {accent-color:#315d9e;flex:none;width:1.15rem;height:1.15rem;margin:.25rem 0 0}
+.tr-wrap .tr-question {min-width:0}
+.tr-question legend {font-weight:700;color:#34598e;padding:0 .35rem}
+.tr-wrap .tr-option {border:1px solid #dce4ee;border-radius:9px;margin:.45rem 0;padding:.7rem .8rem}
+.tr-option:has(input:checked) {border-color:#4266a4;background:#edf3ff}
+.tr-wrap .tr-feedback {font-size:.9rem;color:#815015;margin:.6rem 0 0}
+.tr-feedback:empty {display:none}
+.tr-wrap .tr-feedback.ok,.tr-wrap .tr-status {color:#176346}
+.tr-wrap .tr-form {display:grid;gap:1rem}
+.tr-form label {display:grid;gap:.35rem;font-weight:650}
+.tr-form input,.tr-form select,.tr-form textarea {width:100%;border:1px solid #bdcbdc;border-radius:8px;padding:.7rem;font:inherit;color:inherit;background:#fff}
+.tr-form textarea {resize:vertical;min-height:110px}
+.tr-wrap .tr-actions {margin-top:1.4rem}
+.tr-wrap .tr-submit {background:#315d9e;color:#fff;border:0;border-radius:9px;padding:.8rem 1.25rem;font:inherit;font-weight:700;cursor:pointer}
+.tr-wrap .tr-submit:disabled {opacity:.65;cursor:wait}
+.tr-wrap [data-tr-error] {color:#9b3b26;font-size:.9rem}
+.tr-wrap .tr-foot {color:#54647b;font-size:.88rem;margin-top:1rem}
+.tr-wrap :focus-visible {outline:3px solid #6b94d2;outline-offset:3px}

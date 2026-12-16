@@ -1,0 +1,47 @@
+.ixl-lead{color:#243d32;--ixl-line:#dce5da;--ixl-muted:#607368;--ixl-green:#326b4b;max-width:1280px;margin:0 auto;padding:8px 0 32px;line-height:1.65}
+.ixl-lead *{box-sizing:border-box}
+.ixl-lead .ixl-eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--ixl-green)}
+.ixl-lead h1{font-size:clamp(25px,3vw,36px);letter-spacing:-.045em;line-height:1.3;margin:8px 0}
+.ixl-lead h2{font-size:21px;letter-spacing:-.035em;margin:0}
+.ixl-lead h3{font-size:16px;margin:3px 0 0;overflow-wrap:anywhere}
+.ixl-lead h4{font-size:14px;margin:0 0 8px}
+.ixl-lead p{margin:5px 0}
+.ixl-lead .ixl-intro{font-size:14px;color:var(--ixl-muted);max-width:790px;margin:0 0 22px}
+.ixl-lead .ixl-metrics,.ixl-lead .ixl-reviewers{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ixl-lead .ixl-metrics section,.ixl-lead .ixl-panel,.ixl-lead .ixl-reviewer,.ixl-lead .ixl-paper{background:#fff;border:1px solid var(--ixl-line);border-radius:10px}
+.ixl-lead .ixl-metrics section{padding:17px 20px;display:grid;gap:4px;background:#f8faf5}
+.ixl-lead .ixl-metrics strong{font-size:30px;font-weight:650;line-height:1.35;color:var(--ixl-green)}
+.ixl-lead .ixl-metrics em{font-size:16px;font-style:normal;color:var(--ixl-muted)}
+.ixl-lead small,.ixl-lead .ixl-muted,.ixl-lead .ixl-metrics span{color:var(--ixl-muted);font-size:12px}
+.ixl-lead progress{width:100%;height:7px;accent-color:var(--ixl-green)}
+.ixl-lead .ixl-panel{margin-top:18px;padding:22px}
+.ixl-lead .ixl-reviewers{margin-top:15px}
+.ixl-lead .ixl-reviewer,.ixl-lead .ixl-paper{padding:16px;min-width:0}
+.ixl-lead header,.ixl-lead .ixl-section-head,.ixl-lead .ixl-result-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.ixl-lead .ixl-pill{display:inline-block;border-radius:20px;background:#e7f1e3;color:#35623b;padding:3px 9px;font-size:11px;font-weight:650;white-space:nowrap}
+.ixl-lead .ixl-pill.warn,.ixl-lead .ixl-alert{background:#fff3dc;color:#78591c}
+.ixl-lead .ixl-pill.neutral{background:#eef1eb;color:#607064}
+.ixl-lead .ixl-progress{display:grid;gap:2px;font-size:12px;margin-top:10px}
+.ixl-lead .ixl-alert{padding:10px;border-radius:6px;font-size:12px;overflow-wrap:anywhere;margin:10px 0}
+.ixl-lead .ixl-details{border-top:1px solid var(--ixl-line);margin-top:10px}
+.ixl-lead summary{cursor:pointer;color:var(--ixl-green);font-size:12px;padding:8px 0}
+.ixl-lead .ixl-note{border-top:1px solid var(--ixl-line);padding:8px 0;font-size:12px}
+.ixl-lead .ixl-note small{display:block}
+.ixl-lead .ixl-note p,.ixl-lead .ixl-field dd{white-space:pre-wrap;overflow-wrap:anywhere}
+.ixl-lead .ixl-section-head button{border:1px solid var(--ixl-green);border-radius:6px;background:var(--ixl-green);color:white;padding:9px 13px;font-size:12px;cursor:pointer;white-space:nowrap}
+.ixl-lead .ixl-filters{display:flex;gap:12px;flex-wrap:wrap;padding:14px 0}
+.ixl-lead .ixl-filters label{display:grid;gap:4px;font-size:12px;color:var(--ixl-muted);min-width:140px;flex:1}
+.ixl-lead .ixl-filters select{max-width:100%;width:100%;border:1px solid var(--ixl-line);border-radius:6px;padding:8px;background:white;color:#243d32;font:inherit}
+.ixl-lead .ixl-paper{margin-top:10px;background:#fbfcf8}
+.ixl-lead .ixl-entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:10px;margin-top:12px}
+.ixl-lead .ixl-entry{border:1px solid var(--ixl-line);border-radius:7px;padding:12px;background:white;min-width:0}
+.ixl-lead .ixl-result-head{align-items:center;justify-content:flex-start;font-size:12px;flex-wrap:wrap}
+.ixl-lead .ixl-fields{margin:8px 0}
+.ixl-lead .ixl-field{padding:5px 0;border-bottom:1px solid var(--ixl-line);font-size:12px}
+.ixl-lead .ixl-field dt{color:var(--ixl-muted);font-size:11px}
+.ixl-lead .ixl-field dd{margin:0}
+.ixl-lead :focus-visible{outline:2px solid #326b4b;outline-offset:3px}
+@media(max-width:900px){.ixl-lead .ixl-reviewers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ixl-lead .ixl-metrics,.ixl-lead .ixl-reviewers{grid-template-columns:1fr}.ixl-lead .ixl-panel{padding:14px}.ixl-lead .ixl-section-head{display:block}.ixl-lead .ixl-section-head button{margin-top:8px}.ixl-lead .ixl-paper header{flex-wrap:wrap}}
+@media(min-width:850px){.ixl-lead .ixl-reviewers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ixl-lead .ixl-fields dd,.ixl-lead .ixl-note p{overflow-wrap:anywhere;white-space:pre-wrap}

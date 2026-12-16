@@ -1,0 +1,30 @@
+.cal,.cal-sync{max-width:860px;margin:auto;font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+.cal h1{font-size:clamp(26px,3vw,34px);line-height:1.3;margin:8px 0}
+.cal h2{font-size:21px;line-height:1.4;margin:6px 0 12px;letter-spacing:-.025em}
+.cal-sync{text-align:right;margin-bottom:12px}
+.cal progress{width:100%;height:12px;accent-color:var(--green)}
+.cal-card,.cal-list{margin:16px 0;background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,30px)}
+.cal-card>label,.cal-card fieldset{display:block;margin:20px 0;font-weight:600;min-width:0}
+.cal-card input:not([type=checkbox],[type=radio]),.cal-card textarea{display:block;width:100%;padding:12px;border:1px solid #b3c8c1;border-radius:9px;font-weight:400;line-height:1.55;margin:7px 0 12px;background:#fcfdfb}
+.cal-card fieldset{border:0;padding:0}
+.cal-card legend{padding:0}
+.cal-card p{font-weight:400}
+.cal-choice{display:inline-flex;min-height:44px;align-items:center;gap:7px;font-weight:500;margin-right:18px}
+.cal-choice input{width:18px;height:18px;accent-color:var(--green)}
+.cal-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+.cal-links a,.cal summary{color:#165640;font-weight:600;cursor:pointer}
+.cal-links a{text-decoration:underline;text-underline-offset:4px}
+.cal details{padding-block:12px;border-top:1px solid var(--line)}
+.cal-list>div{padding:12px 0}
+.cal [role=alert]{color:#963b18}
+.cal-ok{padding:14px 18px;background:#e0f0e6;margin:16px 0;border-radius:10px}
+.cal code{font-size:14px;overflow-wrap:anywhere}
+.cal .tr-wrap{padding-top:4px}
+.cal .tr-kicker,.cal .tr-progress .current,.cal .tr-wrap a{color:var(--green)}
+.cal .tr-progress .current,.cal .tr-check{background:var(--pale);border-color:#92b9a7}
+.cal .tr-progress .current span{background:var(--green)}
+.cal .tr-wrap h1{font-size:24px}
+.cal [role=status]{color:#22594b}
+#app{min-width:0}
+body:not(.is-locked) .prototype-note,.role-label,#reset{display:none!important}
+@media(max-width:680px){.cal-sync{margin-bottom:10px}.cal .tr-progress li{flex-basis:100%;padding:4px 8px}.cal .tr-progress{gap:4px}}

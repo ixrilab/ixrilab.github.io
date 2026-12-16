@@ -1,2 +1,8 @@
 export const guideFrame=body=>'<div class="public-guide"><nav class="login-guide-links" aria-label="검토 안내"><a href="#home">검토 자료 열기</a><a href="#codebook">판정 기준표</a><a href="#flow">검토 순서</a></nav>'+body+'</div>';
-export function workflowGuide(){return '<div class="page-heading"><div><div class="eyebrow">XRMemory / REVIEW WORKFLOW</div><h1>이 순서로 검토하세요</h1></div></div><section class="panel card-pad"><ol class="line-list"><li><strong>1. 내 계정으로 자료 열기</strong><p>이 페이지에서 본인의 계정과 전달받은 10자리 암호를 입력합니다.</p></li><li><strong>2. 이전 판단과 기준 확인</strong><p>지난번 선택과 이유를 확인하고 판정 기준표를 읽습니다.</p></li><li><strong>3. 원문을 읽고 판단 제출</strong><p>같은 의견이면 이전 이유를 유지합니다. 달라진 판단은 원문 위치와 함께 남깁니다.</p></li><li><strong>4. 두 판단 비교</strong><p>판단이 일치하면 근거와 변경 이력을 기록합니다. 남은 불일치만 조정합니다.</p></li><li><strong>5. 미해결 논문 조정</strong><p>댓글로 원문 근거와 기준을 대조합니다. 합의되지 않으면 회의나 총괄 판정으로 넘깁니다.</p></li></ol><p class="caption">새 입력과 가상 상대 답변은 연습입니다. 실제 공저자 공동 판정으로 저장되지 않습니다.</p><div class="actions"><a class="primary" href="#home">내 자료 열기 →</a><a class="secondary" href="#codebook">판정 기준표</a></div></section>';}
+export function workflowGuide(){return `<div class="cal"><h1>리뷰어 진행 매뉴얼</h1><section class="cal-card">
+<h2>Phase 0 · 기준 익히기</h2><p>본인 계정으로 로그인해 ‘내 작업’을 여세요. 안내를 확인하고, 기준 문제 3개를 푼 다음 공개 연습 논문에서 역할 한 개와 근거를 기록합니다. 이 단계의 답변도 총괄에게 전달됩니다.</p>
+<h2>Phase 1 · 기준 보정</h2><p>공통 4편과 교차 배정 4편을 화면 순서대로 읽습니다. 다른 사람의 판정을 미리 확인하지 마세요. 원문이 열리지 않으면 ‘원문 접근 문제’를 펼쳐 총괄에게 보류 사유를 보냅니다.</p>
+<p>읽은 판본, 포함·제외 제안 또는 확인 필요, 역할, 근거 위치와 이유, 과거 판정 열람 여부와 소요 시간을 적습니다. 각 역할별 근거를 구분하고, 확인이 필요한 내용은 질문에 씁니다.</p>
+<h2>저장과 제출</h2><p>화면을 떠나기 전에 초안을 저장하세요. 초안은 본인만 이어 쓸 수 있습니다. 제출 후 접수 ID와 시각을 확인하세요. 연결이 끊겼다면 서버 기록을 새로고침해 확인하고, 수정이 필요하면 논문 번호와 접수 ID를 총괄에게 알려주세요.</p>
+<p>8편 제출 후 마지막 의견을 보내면 완료됩니다. 이 단계에서는 보정 의견만 수집합니다. 논문 포함 여부는 연구팀이 별도로 확정합니다.</p>
+<div class="cal-links"><a href="#home">내 작업 열기</a><a href="#codebook">판정 기준표</a></div></section></div>`}
