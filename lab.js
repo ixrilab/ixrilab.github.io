@@ -28,15 +28,24 @@ if(form){
  const fields=form.elements;
  const params=new URLSearchParams(location.search);
  for(const input of form.querySelectorAll('[name]')){
+   if(input.type==='radio')continue;
    if(input.type==='checkbox')input.checked=params.has(input.name);
    else input.value=params.get(input.name)||'';
  }
+ const area=params.get('area');
+ if(area)fields.area.value=area;
  function filter(){
+   const area=fields.area.value;
+   for(const option of fields.project.options){
+     option.hidden=!!(area && option.value && option.dataset.area!==area);
+     if(option.hidden && option.selected)fields.project.value='';
+   }
    const terms=fields.q.value.trim().toLowerCase().split(/\s+/);
    let count=0;
    for(const r of records){
      const d=r.dataset;
-     r.hidden=!!((fields.year.value&&d.year!==fields.year.value)||
+     r.hidden=!!((area&&!d.areas.split(' ').includes(area))||
+       (fields.year.value&&d.year!==fields.year.value)||
        (fields.project.value&&!d.projects.split(' ').includes(fields.project.value))||
        (fields.scope.value&&d.scope!==fields.scope.value)||
        (fields.award.checked&&d.award!=='true')||

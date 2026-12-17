@@ -174,3 +174,18 @@ section>.row{margin-bottom:30px}
 .tail span,.join span{display:inline-flex;align-items:center}
 .play small,.paper>small,.record b,#count,.update small,.label,.folio{font-variant-numeric:tabular-nums lining-nums}
 .icon-tail{white-space:nowrap}
+
+.projects .area-label{margin:22px 0 0}
+.projects .area-label+h3{margin-top:6px}
+.area-filters{display:flex;flex:0 0 100%;gap:8px 26px;flex-wrap:wrap}
+#filters .area-filters label{cursor:pointer;position:relative;padding:0}
+.area-filters input{position:absolute;opacity:0;inset:0;width:100%;cursor:pointer}
+.area-filters span{display:block;padding:6px 0;border-bottom:2px solid transparent;font-size:15px;font-weight:600}
+.area-filters input:checked+span{color:#ad293b;border-color:currentColor}
+.area-filters input:focus-visible+span{outline:3px solid #e05456;outline-offset:3px}
+@media(max-width:540px){
+  .area-filters{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+  .area-filters span{font-size:14px}
+  #filters select{flex-basis:100%}
+}
+.sr-question{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
