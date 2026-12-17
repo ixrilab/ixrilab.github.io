@@ -135,6 +135,8 @@ nav [aria-current]{color:#ffa4a7}
 figure img{width:100%;display:block}
 figcaption{font-size:14px;margin-top:15px;color:var(--muted)}
 .story{margin-top:70px}
+.story .focus-title{margin-top:32px}
+.context{max-width:68ch;color:var(--muted);line-height:1.65;margin-bottom:24px}
 main video{border-radius:10px;aspect-ratio:16/9;object-fit:contain}
 section>.row{margin-bottom:30px}
 .roster{grid-template-columns:1fr 1.55fr;align-items:start;padding:48px 0}
