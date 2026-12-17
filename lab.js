@@ -36,10 +36,6 @@ if(form){
  if(area)fields.area.value=area;
  function filter(){
    const area=fields.area.value;
-   for(const option of fields.project.options){
-     option.hidden=!!(area && option.value && option.dataset.area!==area);
-     if(option.hidden && option.selected)fields.project.value='';
-   }
    const terms=fields.q.value.trim().toLowerCase().split(/\s+/);
    let count=0;
    for(const r of records){
