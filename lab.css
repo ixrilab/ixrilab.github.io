@@ -27,10 +27,10 @@ nav a:hover,.tail a:hover,footer a:hover{color:#ff9398}
 .kicker b,.tail b{font-weight:400;color:#adb3c4}
 .kicker i,.label:before{width:26px;height:2px;content:"";background:var(--accent)}
 h1,h2,h3{font-weight:600}
-h1{font-size:clamp(62px,6.65vw,100px);letter-spacing:-.068em;line-height:1.005;margin:26px 0 22px}
+h1{font-size:clamp(62px,6.25vw,94px);letter-spacing:-.052em;line-height:1.055;margin:26px 0 22px}
 h1 span,footer h2 span{color:var(--accent)}
-.motto{font-size:clamp(18px,1.65vw,24px);letter-spacing:-.028em;color:#e0e5f1}
-.play{gap:14px;margin-top:40px;font-weight:600;font-size:15px}
+.motto{font-size:clamp(17px,1.45vw,21px);letter-spacing:-.012em;line-height:1.55;color:#f2f5ff;max-width:min(49ch,50vw);text-wrap:pretty}
+.play{gap:14px;margin-top:30px;font-weight:600;font-size:16px}
 .play small{font-size:13px;color:#c0c6d4;font-weight:400;border-left:1px solid #ffffff54;padding-left:14px}
 .triangle{width:50px;height:50px;display:grid;place-items:center;border-radius:50%;background:white;color:var(--ink);transition:.2s}
 .triangle:before{content:"";border-left:13px solid;border-block:8px solid transparent;margin-left:4px}
@@ -42,17 +42,20 @@ button:hover .triangle{background:var(--accent);color:white}
 .tail b{margin:0 10px}
 section,footer{padding:clamp(64px,7vw,112px) 0}
 .label{color:#ad293b;margin-bottom:24px}
-h2{font-size:clamp(38px,4.1vw,62px);line-height:1.08;letter-spacing:-.06em}
+h2{font-size:clamp(38px,4.1vw,62px);line-height:1.08;letter-spacing:-.048em}
 .lead,.people{display:grid;grid-template-columns:1.35fr 1fr;gap:7%;align-items:end}
 .lead p,article p,footer p:not(.label){color:var(--muted);font-size:18px;line-height:1.6;letter-spacing:-.015em;text-wrap:pretty}
 .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:54px}
 article{display:flex;flex-direction:column}
 article button{position:relative;overflow:hidden;border-radius:8px}
 article img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover}
-article .triangle{position:absolute;bottom:15px;left:15px;width:40px;height:40px}
+article .triangle{position:absolute;bottom:15px;left:15px;width:44px;height:44px}
 article .triangle:before{border-width:6px 0 6px 10px}
 h3{font-size:clamp(22px,2vw,30px);letter-spacing:-.045em;margin:21px 0 10px}
-article p{font-size:16px;margin-bottom:20px}
+article p{font-size:16px;margin-bottom:10px}
+.projects article a{min-height:44px;padding-block:10px;align-self:flex-start;font-size:15px}
+.projects article a:hover,.projects article a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.projects article button:focus-visible{outline-offset:3px}
 article a,.row a{font-weight:600;font-size:14px;margin-top:auto}
 main a:hover{color:#ad293b}
 #publications{background:#f4f6fa}
@@ -87,7 +90,7 @@ nav{gap:20px}
 @media(max-width:740px){
 header{min-height:clamp(630px,89svh,820px)}
 header::before{background-position:79% center}
-header::after{background:linear-gradient(0deg,#040c21 0%,#040c21e8 18%,#040c2177 60%,#040c2140 80%,#040c21cc)}
+header::after{background:linear-gradient(0deg,#040c21 0%,#040c21e8 18%,#040c2199 54%,#040c2140 80%,#040c21cc)}
 .top{height:74px}
 .brand{font-size:21px;gap:9px}
 .brand img{width:112px;height:auto}
@@ -95,10 +98,10 @@ header::after{background:linear-gradient(0deg,#040c21 0%,#040c21e8 18%,#040c2177
 nav{display:none;position:absolute;top:74px;left:0;width:100%;background:#090f23;padding:22px 5%;z-index:2}
 nav.open{display:grid;gap:0}
 nav a,.join{padding:14px 0;border:0}
-.intro{margin-top:auto;margin-bottom:0;padding:80px 0 42px}
-h1{font-size:clamp(37px,11.3vw,70px);margin:18px 0}
-.motto{font-size:18px;max-width:29ch;text-wrap:balance}
-.kicker,.label{font-size:10px;letter-spacing:.08em;gap:8px}
+.intro{margin-top:auto;margin-bottom:0;padding:84px 0 28px}
+h1{font-size:clamp(34px,11vw,68px);margin:18px 0}
+.motto{font-size:16px;max-width:42ch;text-wrap:pretty}
+.kicker,.label{font-size:11px;letter-spacing:.07em;gap:8px}
 .kicker i{width:16px}
 .play{margin-top:24px}
 .tail{min-height:62px;font-size:13px}
@@ -122,7 +125,7 @@ header.compact{min-height:0;z-index:3}
 .compact .top{border:none}
 nav [aria-current]{color:#ffa4a7}
 .heading{margin-bottom:54px}
-.heading h1{font-size:clamp(37px,6vw,86px);line-height:1.1}
+.heading h1{font-size:clamp(36px,5.2vw,72px);line-height:1.1;letter-spacing:-.05em;text-wrap:balance}
 .heading>p:last-child,.split p:not(.label),.roster p{color:var(--muted);max-width:64ch;font-size:clamp(17px,1.4vw,21px);line-height:1.65;letter-spacing:-.02em}
 .more,.back,.tags a,.record b,#filters button,.update small,.award{color:#ad293b;font-weight:600;font-size:14px}
 .more,.back{display:inline-block;margin-top:22px}

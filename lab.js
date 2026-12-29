@@ -11,7 +11,7 @@ const dialog=document.querySelector('dialog'),player=dialog.querySelector('video
 const demos=[...document.querySelectorAll('[data-demo]')];
 function play(index,reel){
  const btn=demos[index];
- document.querySelector('#demo-title').textContent=(reel?(index+1)+' / '+demos.length+'   ·   ':'')+btn.closest('article').querySelector('h3').textContent;
+ document.querySelector('#demo-title').textContent=(reel?(index+1)+' / '+demos.length+'   ·   ':'')+(btn.closest('article').querySelector('.name') || btn.closest('article').querySelector('h3')).textContent;
  player.src='media/'+btn.dataset.demo+(reel?'-home':'-research')+'.mp4';
  if(!dialog.open)dialog.showModal();
  player.onended=()=>{if(reel && index+1<demos.length)play(index+1,true)};
