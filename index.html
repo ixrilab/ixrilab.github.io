@@ -6,10 +6,10 @@
 <link rel="icon" href="media/ixri-micro.svg">
 <meta name="description" content="IXRI Lab at La Trobe University develops the scientific foundations and technologies for capturing, understanding, and reusing human experience.">
 <title>IXRI Lab — Interactive XR Intelligence Lab</title>
-<link rel="stylesheet" href="lab.css">
-<script defer src="lab.js?v=2"></script>
-<link rel="stylesheet" href="projects.css">
-<script defer src="projects.js"></script>
+<link rel="stylesheet" href="lab.css?v=3">
+<script defer src="lab.js?v=3"></script>
+<link rel="stylesheet" href="projects.css?v=2">
+<script defer src="projects.js?v=2"></script>
 </head>
 <body>
 <header id="home">
@@ -24,6 +24,9 @@
 <p class="motto">We develop the scientific foundations and technologies for capturing, understanding, and reusing human experience across people, spaces, and time.</p>
 <button class="play" data-reel><span class="triangle"></span> Watch showreel <small>00:15</small></button>
 </div>
+<div class="wrap reel-panel" hidden>
+<div><strong aria-live="polite"></strong><button type="button">Back to overview <svg class="ui-icon" aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+</div>
 <div class="wrap tail"><a href="#research"><span><svg class="ui-icon" aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span> Explore our research</a><div>XRMemory <b>/</b> Concept illustration</div></div>
 </header>
 <main>
@@ -36,7 +39,7 @@
 <span><span class="field">01 <em>/</em> Memory</span><span class="name">XRMemory</span></span>
 <svg class="sign" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button></h3>
 <div class="note" id="note0"><p>What must we preserve from human experience, and what can AI regenerate?</p><a href="projects/xrmemory/index.html" aria-label="Project and papers for XRMemory">Project and papers <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.75" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
-<button class="film" id="film0" data-demo="xrmemory" aria-label="Play XRMemory demo"><img src="media/xrmemory-quest-replay.jpg" alt="A recorded player reappears by a puzzle table"><span class="filmtext"><span class="triangle"></span><span><span class="watch">Watch demo</span>Replaying the River Crossing puzzle</span></span></button>
+<div class="film" id="film0"><div class="demo-frame"><button type="button" data-demo="xrmemory" data-title="XRMemory" aria-label="Play XRMemory demo"><img src="media/xrmemory-quest-replay.jpg" alt="A recorded player reappears by a puzzle table"><span class="triangle"></span></button></div><button type="button" class="filmtext"><span class="triangle"></span><span><span class="watch">Watch demo</span>Replaying the River Crossing puzzle</span></button></div>
 </article>
 <article class="study" id="xr-telepresence">
 <h3><button class="choose" id="choose1" aria-expanded="false" aria-controls="note1 film1">
@@ -44,7 +47,7 @@
 <span><span class="field">02 <em>/</em> Collaboration</span><span class="name">XR Telepresence</span></span>
 <svg class="sign" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button></h3>
 <div class="note" id="note1"><p>How can people continue each other’s work across time and space?</p><a href="projects/xr-telepresence/index.html" aria-label="Project and papers for XR Telepresence">Project and papers <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.75" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
-<button class="film" id="film1" data-demo="rover" aria-label="Play XR Telepresence demo"><img src="media/transpace-rover-views.jpg" alt="Two remote collaborators assembling a Mars rover"><span class="filmtext"><span class="triangle"></span><span><span class="watch">Watch demo</span>Building a Mars rover from two rooms</span></span></button>
+<div class="film" id="film1"><div class="demo-frame"><button type="button" data-demo="rover" data-title="XR Telepresence" aria-label="Play XR Telepresence demo"><img src="media/transpace-rover-views.jpg" alt="Two remote collaborators assembling a Mars rover"><span class="triangle"></span></button></div><button type="button" class="filmtext"><span class="triangle"></span><span><span class="watch">Watch demo</span>Building a Mars rover from two rooms</span></button></div>
 </article>
 <article class="study" id="xr-apprenticeship">
 <h3><button class="choose" id="choose2" aria-expanded="false" aria-controls="note2 film2">
@@ -52,7 +55,7 @@
 <span><span class="field">03 <em>/</em> Learning</span><span class="name">XR Apprenticeship</span></span>
 <svg class="sign" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button></h3>
 <div class="note" id="note2"><p>How can one expert demonstration become a personalised learning experience for many?</p><a href="projects/xr-apprenticeship/index.html" aria-label="Project and papers for XR Apprenticeship">Project and papers <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.75" fill="none"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
-<button class="film" id="film2" data-demo="assembly" aria-label="Play XR Apprenticeship demo"><img src="media/assembly-playback.jpg" alt="Retrieving a drone assembly step in mixed reality"><span class="filmtext"><span class="triangle"></span><span><span class="watch">Watch demo</span>Revisiting a drone assembly step</span></span></button>
+<div class="film" id="film2"><div class="demo-frame"><button type="button" data-demo="assembly" data-title="XR Apprenticeship" aria-label="Play XR Apprenticeship demo"><img src="media/assembly-playback.jpg" alt="Retrieving a drone assembly step in mixed reality"><span class="triangle"></span></button></div><button type="button" class="filmtext"><span class="triangle"></span><span><span class="watch">Watch demo</span>Revisiting a drone assembly step</span></button></div>
 </article></div></section>
 <section id="publications"><div class="wrap">
 <p class="label">Publications</p><div class="row"><h2>Selected papers</h2><a href="publications.html">All <span class="icon-tail">publications <svg class="ui-icon" aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></a></div>
@@ -71,6 +74,5 @@
 <a href="mailto:D.Kim@latrobe.edu.au"><span class="icon-tail">D.Kim@latrobe.edu.au <svg class="ui-icon" aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
 <div class="row"><small>© 2026 IXRI Lab · La Trobe University, Melbourne</small><a href="https://dooyoung.me/privacy.html">Privacy</a><a href="brand.html">Brand guide</a><a href="#home">Back to <span class="icon-tail">top <svg class="ui-icon" aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></span></a></div>
 </div></footer>
-<dialog aria-labelledby="demo-title"><div class="row"><strong id="demo-title"></strong><button aria-label="Close video"><svg class="ui-icon" aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><video controls playsinline></video></dialog>
-<script defer src="analytics.js?v=1"></script>
+<script defer src="analytics.js?v=2"></script>
 </body></html>

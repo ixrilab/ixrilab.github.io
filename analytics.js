@@ -95,7 +95,7 @@
     const clip = new URL(v.currentSrc || v.src, location.href).pathname.match(/\/(xrmemory|rover|assembly)-(home|research)\.mp4$/);
     if (!clip) return;
     const automatic = v.closest('.spotlight') || v.dataset.playKind === 'auto';
-    const reel = v.closest('dialog') && clip[2] === 'home';
+    const reel = v.hasAttribute('data-showreel') && clip[2] === 'home';
     if (reel && clip[1] !== 'xrmemory') return;
     const item = reel ? 'showreel' : clip[1];
     if (automatic) {

@@ -7,21 +7,88 @@ function expand(open){
 menu.onclick=()=>expand(!nav.classList.contains('open'));
 nav.onclick=()=>expand(false);
 document.addEventListener('keydown',event=>{if(event.key==='Escape')expand(false)});
-const dialog=document.querySelector('dialog'),player=dialog.querySelector('video');
 const demos=[...document.querySelectorAll('[data-demo]')];
-function play(index,reel){
- const btn=demos[index];
- document.querySelector('#demo-title').textContent=(reel?(index+1)+' / '+demos.length+'   ·   ':'')+(btn.closest('article').querySelector('.name') || btn.closest('article').querySelector('h3')).textContent;
- player.src='media/'+btn.dataset.demo+(reel?'-home':'-research')+'.mp4';
- if(!dialog.open)dialog.showModal();
- player.onended=()=>{if(reel && index+1<demos.length)play(index+1,true)};
- player.play().catch(()=>{});
+const reelButton=document.querySelector('[data-reel]');
+const reelPanel=document.querySelector('.reel-panel');
+let active=null;
+function stopPlayback(restoreFocus=false){
+ if(!active)return;
+ const {video,button}=active;
+ active=null;
+ video.pause();
+ video.removeAttribute('src');
+ video.load();
+ video.remove();
+ if(button===reelButton){
+   reelPanel.hidden=true;
+   document.querySelector('.intro').hidden=false;
+ }else{
+   button.style.visibility='';
+   updateCaption(button,false);
+ }
+ if(restoreFocus)button.focus({preventScroll:true});
 }
-document.querySelector('[data-reel]')?.addEventListener('click',()=>play(0,true));
-demos.forEach((btn,i)=>btn.onclick=()=>play(i,false));
-dialog.querySelector('button').onclick=()=>dialog.close();
-dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
-dialog.onclose=()=>{player.pause();player.removeAttribute('src');player.load()};
+function updateCaption(button,playing){
+ const caption=button.closest('.film')?.querySelector('.filmtext');
+ if(!caption)return;
+ caption.querySelector('.watch').textContent=playing?'Pause demo':'Watch demo';
+ caption.classList.toggle('playing',playing);
+}
+function startPlayback(button,index){
+ stopPlayback();
+ const reel=button===reelButton;
+ const video=document.createElement('video');
+ video.controls=true;
+ video.playsInline=true;
+ video.muted=true;
+ video.tabIndex=0;
+ const frame=reel?reelPanel:button.parentElement;
+ if(reel){
+   document.querySelector('.intro').hidden=true;
+   reelPanel.hidden=false;
+   video.dataset.showreel='true';
+ }else{
+   button.style.visibility='hidden';
+   video.poster=button.querySelector('img').src;
+ }
+ frame.append(video);
+ active={video,button};
+ function loadClip(){
+   const demo=demos[index];
+   const title=demo.dataset.title;
+   if(reel)reelPanel.querySelector('strong').textContent=(index+1)+' / '+demos.length+' · '+title;
+   video.setAttribute('aria-label',title+' demo');
+   video.src='media/'+demo.dataset.demo+(reel?'-home':'-research')+'.mp4';
+   video.play().catch(error=>{
+     if(active?.video===video && error.name!=='AbortError')updateCaption(button,false);
+   });
+ }
+ video.onplay=()=>updateCaption(button,true);
+ video.onpause=()=>updateCaption(button,false);
+ video.onended=()=>{
+   if(active?.video!==video)return;
+   if(reel && index+1<demos.length){index++;loadClip()}
+   else stopPlayback(document.activeElement===video);
+ };
+ loadClip();
+ video.focus({preventScroll:true});
+}
+demos.forEach((button,index)=>{
+ button.onclick=()=>startPlayback(button,index);
+ const caption=button.closest('.film')?.querySelector('.filmtext');
+ if(caption)caption.onclick=()=>{
+   if(active?.button!==button)return startPlayback(button,index);
+   const v=active.video;
+   if(v.paused)v.play().catch(()=>{});else v.pause();
+ };
+});
+reelButton?.addEventListener('click',()=>startPlayback(reelButton,0));
+reelPanel?.querySelector('button').addEventListener('click',()=>stopPlayback(true));
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape' && !document.fullscreenElement && active)stopPlayback(true);
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)active?.video.pause()});
+window.addEventListener('pagehide',()=>stopPlayback());
 const form=document.querySelector('#filters');
 if(form){
  const records=[...document.querySelectorAll('.record')];

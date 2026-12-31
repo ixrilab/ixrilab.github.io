@@ -4,6 +4,7 @@
  function select(active) {
    controls.forEach(button => {
      const selected=button===active;
+     if(!selected && button.closest('article').querySelector('video'))stopPlayback();
      button.setAttribute('aria-expanded',String(selected));
      button.setAttribute('aria-disabled',String(selected));
      button.querySelector('.sign path').setAttribute('d',selected?'M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0':'M4 12h16M12 4v16');
